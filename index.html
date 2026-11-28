@@ -544,7 +544,7 @@ S.portada.forEach((s,i)=>{
 });
 let cur=0,timer;const slides=[...hero.querySelectorAll(".slide")];
 function show(i,user){slides[cur].classList.remove("on");dots.children[cur].setAttribute("aria-current","false");cur=(i+slides.length)%slides.length;slides[cur].classList.add("on");dots.children[cur].setAttribute("aria-current","true");if(user){clearInterval(timer);auto()}}
-if(slides.length<2)dots.hidden=true;
+if(slides.length<2)dots.style.display="none";
 function auto(){if(slides.length>1&&!matchMedia("(prefers-reduced-motion:reduce)").matches)timer=setInterval(()=>show(cur+1),6500)}
 auto();
 hero.addEventListener("mouseenter",()=>clearInterval(timer));hero.addEventListener("mouseleave",()=>{clearInterval(timer);auto()});
