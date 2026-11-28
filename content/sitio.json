@@ -156,17 +156,22 @@
     "horario": [
       {
         "dias": "Lunes a viernes",
-        "abre": "09:00",
-        "cierra": "19:00"
+        "abre": "08:00",
+        "cierra": "18:30"
       },
       {
         "dias": "Sábado",
-        "abre": "09:30",
-        "cierra": "14:00"
+        "abre": "08:00",
+        "cierra": "17:00"
+      },
+      {
+        "dias": "Domingo",
+        "abre": "09:00",
+        "cierra": "15:00"
       }
     ]
   },
-  "aviso": "Precios y horario de ejemplo: se reemplazan con la información real de la joyería.",
+  "aviso": "Precios de ejemplo: se reemplazan con los precios reales de la joyería.",
   "videos": [
     {
       "video": "videos/video-7.mp4",

@@ -587,12 +587,14 @@ if(S.videos&&S.videos.length){$("#videos").hidden=false;
 
 /* ---------- tienda y horario ---------- */
 const T=S.tienda;
+const h12=t=>{const[H,M]=String(t).split(":").map(Number);if(isNaN(H))return esc(t);return (H%12||12)+":"+String(M||0).padStart(2,"0")+(H<12?" a. m.":" p. m.")};
+const DAYS={"Lunes a viernes":[1,2,3,4,5],"Lunes a sábado":[1,2,3,4,5,6],"Sábado":[6],"Domingo":[0],"Lunes a domingo":[0,1,2,3,4,5,6]};
+
 $("#st-n").textContent=T.nombre;$("#st-d").textContent=T.direccion;
 $("#st-t").innerHTML=`<a href="tel:${esc(T.telefono.replace(/[^\d+]/g,""))}">${esc(T.telefono)}</a>`;
 $("#st-c").innerHTML=S.correo?`<a href="mailto:${esc(S.correo)}">${esc(S.correo)}</a>`:"—";
-$("#st-h").innerHTML=T.horario.map(h=>`<div><span>${esc(h.dias)}</span><span>${esc(h.abre)} – ${esc(h.cierra)}</span></div>`).join("")+`<div><span>Otros días</span><span>Cerrado</span></div>`;
+$("#st-h").innerHTML=T.horario.map(h=>`<div><span>${esc(h.dias)}</span><span>${h12(h.abre)} – ${h12(h.cierra)}</span></div>`).join("")+(T.horario.flatMap(h=>DAYS[h.dias]||[]).length<7?`<div><span>Otros días</span><span>Cerrado</span></div>`:"");
 $("#maplink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(T.busqueda_mapa||T.direccion);
-const DAYS={"Lunes a viernes":[1,2,3,4,5],"Lunes a sábado":[1,2,3,4,5,6],"Sábado":[6],"Domingo":[0],"Lunes a domingo":[0,1,2,3,4,5,6]};
 function status(){const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),mm=s=>{const[a,b]=s.split(":");return+a*60+ +b};
   const open=T.horario.some(h=>(DAYS[h.dias]||[]).includes(d)&&m>=mm(h.abre)&&m<mm(h.cierra));const el=$("#st-s");el.className="status "+(open?"open":"closed");el.textContent=open?"Abierto ahora":"Cerrado ahora";}
 status();setInterval(status,60000);
