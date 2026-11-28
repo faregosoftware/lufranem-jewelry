@@ -146,6 +146,18 @@
       "visible": true
     },
     {
+      "nombre": "Jean Paul Gaultier Le Beau Le Parfum",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Eau de Parfum Intense para caballero, 125 ml. Fragancia original. Consulta precio y disponibilidad.",
+      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Perfumes y fragancias",
       "categoria": "Perfumes",
       "precio": 0,

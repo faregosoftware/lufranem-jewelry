@@ -47,6 +47,12 @@
       "texto": "Clásicos de dama y caballero",
       "dibujo": "watch",
       "foto": "fotos/relojes-dama.jpg"
+    },
+    {
+      "nombre": "Perfumes",
+      "texto": "Fragancias originales",
+      "dibujo": "drops",
+      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg"
     }
   ],
   "nosotros": {
