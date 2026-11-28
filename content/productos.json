@@ -191,7 +191,7 @@
       "foto": "videos/video-5.jpg",
       "dibujo": "drops",
       "destacado": false,
-      "visible": true
+      "visible": false
     }
   ]
 }
