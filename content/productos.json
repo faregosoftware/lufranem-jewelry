@@ -158,6 +158,30 @@
       "visible": true
     },
     {
+      "nombre": "Paco Rabanne 1 Million",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Eau de Toilette para caballero, 100 ml. Fragancia original. Consulta precio y disponibilidad.",
+      "foto": "fotos/perfume-paco-rabanne-1-million.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Hugo Boss Hugo Man",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Eau de Toilette para caballero. Fragancia original. Consulta precio, tamaños y disponibilidad.",
+      "foto": "fotos/perfume-hugo-boss-hugo.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Perfumes y fragancias",
       "categoria": "Perfumes",
       "precio": 0,
