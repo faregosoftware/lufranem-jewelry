@@ -17,6 +17,15 @@
       "categoria": "Todos"
     },
     {
+      "foto": "fotos/reloj-cronografo-negro-plateado.jpg",
+      "eyebrow": "Relojes",
+      "titulo": "El tiempo con estilo",
+      "texto": "Cronógrafos, deportivos y clásicos de dama y caballero, en acero plateado, dorado y combinado.",
+      "boton": "Ver relojes",
+      "destino": "Productos",
+      "categoria": "Relojes"
+    },
+    {
       "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg",
       "eyebrow": "Fragancias originales",
       "titulo": "Perfumes que dejan huella",
