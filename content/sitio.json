@@ -15,24 +15,6 @@
       "boton": "Ver catálogo",
       "destino": "Productos",
       "categoria": "Todos"
-    },
-    {
-      "foto": "fotos/juego-corazon-azul.jpg",
-      "eyebrow": "Juegos completos",
-      "titulo": "Corazones que enamoran",
-      "texto": "Anillo, aretes y collar a juego, con piedra de color y halo de circonias. El regalo perfecto.",
-      "boton": "Ver juegos",
-      "destino": "Productos",
-      "categoria": "Juegos"
-    },
-    {
-      "foto": "fotos/juego-corazones-circonias.jpg",
-      "eyebrow": "Para brillar",
-      "titulo": "Brillo en cada detalle",
-      "texto": "Collares y pulseras cubiertos de circonias para ocasiones especiales.",
-      "boton": "Escríbenos por WhatsApp",
-      "destino": "WhatsApp",
-      "categoria": "Todos"
     }
   ],
   "colecciones": [
