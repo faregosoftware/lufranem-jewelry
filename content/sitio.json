@@ -1,10 +1,10 @@
 {
-  "whatsapp": "59170000000",
-  "whatsapp_visible": "+591 700-00000",
-  "moneda": "Bs",
-  "correo": "contacto@lufranem.com",
-  "instagram": "https://instagram.com/",
-  "facebook": "https://facebook.com/",
+  "whatsapp": "18096470459",
+  "whatsapp_visible": "809-647-0459",
+  "moneda": "RD$",
+  "correo": "",
+  "instagram": "https://www.instagram.com/lufranemjewelry",
+  "facebook": "https://www.facebook.com/lufranemjewelry",
   "tiktok": "",
   "portada": [
     {
@@ -150,9 +150,9 @@
   ],
   "tienda": {
     "nombre": "LUFRANEM JEWELRY",
-    "direccion": "Dirección de la tienda (por confirmar)",
-    "busqueda_mapa": "LUFRANEM JEWELRY",
-    "telefono": "+591 700-00000",
+    "direccion": "Avenida Tamboril, Edif. 28, primer nivel, Santiago Oeste, República Dominicana",
+    "busqueda_mapa": "Avenida Tamboril Edificio 28, Santiago de los Caballeros, República Dominicana",
+    "telefono": "809-647-0459",
     "horario": [
       {
         "dias": "Lunes a viernes",
@@ -166,7 +166,7 @@
       }
     ]
   },
-  "aviso": "Precios, dirección y datos de contacto de ejemplo: se reemplazan con la información real de la joyería.",
+  "aviso": "Precios y horario de ejemplo: se reemplazan con la información real de la joyería.",
   "videos": [
     {
       "video": "videos/video-7.mp4",

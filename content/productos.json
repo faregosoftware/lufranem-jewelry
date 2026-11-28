@@ -4,7 +4,7 @@
     {
       "nombre": "Anillo corazón con halo",
       "categoria": "Anillos",
-      "precio": 180,
+      "precio": 1500,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Plata 925 con piedra en forma de corazón y halo de circonias. Colores: azul cielo, blanco, rojo, azul y negro.",
@@ -28,7 +28,7 @@
     {
       "nombre": "Juego corazón azul",
       "categoria": "Juegos",
-      "precio": 450,
+      "precio": 3500,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Anillo, aretes y collar en plata 925 con corazón azul cielo y halo de circonias.",
@@ -40,7 +40,7 @@
     {
       "nombre": "Juego corazón rojo",
       "categoria": "Juegos",
-      "precio": 320,
+      "precio": 2500,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Collar y aretes en plata 925 con corazón rojo y halo de circonias.",
@@ -52,7 +52,7 @@
     {
       "nombre": "Juego collar y pulsera de corazones",
       "categoria": "Juegos",
-      "precio": 680,
+      "precio": 5500,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Collar y pulsera de corazones totalmente cubiertos de circonias.",
@@ -64,7 +64,7 @@
     {
       "nombre": "Cruz con circonias y cadena",
       "categoria": "Dijes y cruces",
-      "precio": 420,
+      "precio": 3200,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Cruz cubierta de circonias con cadena de bolitas en plata 925.",
@@ -76,7 +76,7 @@
     {
       "nombre": "Cadena barbada con cruz",
       "categoria": "Dijes y cruces",
-      "precio": 390,
+      "precio": 2900,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Cadena tejido barbada y cruz lisa en plata 925.",
@@ -88,7 +88,7 @@
     {
       "nombre": "Medalla redonda con circonias",
       "categoria": "Dijes y cruces",
-      "precio": 350,
+      "precio": 2700,
       "venta_en_linea": true,
       "metal": "plata",
       "descripcion": "Medalla con borde de circonias y cadena en plata 925. Se puede grabar.",

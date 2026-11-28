@@ -113,14 +113,14 @@ content:
     fields:
       - name: whatsapp
         label: WhatsApp para pedidos (solo números, con código de país)
-        description: Ejemplo 59171234567. Aquí llegan los pedidos y consultas.
+        description: Ejemplo 18096470459. Aquí llegan los pedidos y consultas.
         type: string
       - name: whatsapp_visible
         label: WhatsApp como se muestra en la web
         type: string
       - name: moneda
         label: Moneda (como se muestra antes del precio)
-        description: Ejemplo Bs, $, RD$
+        description: Ejemplo RD$
         type: string
       - name: correo
         label: Correo

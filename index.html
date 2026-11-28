@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LUFRANEM JEWELRY · Joyería fina</title>
-<meta name="description" content="LUFRANEM JEWELRY: anillos, collares, aretes, pulseras y relojes en oro y plata 925. Grabado, ajuste de talla y diseño a medida. Pedidos por WhatsApp.">
+<meta name="description" content="LUFRANEM JEWELRY, Santiago, República Dominicana: anillos, collares, aretes, pulseras y relojes en oro y plata 925. Grabado, ajuste de talla y diseño a medida. Pedidos por WhatsApp.">
 <meta property="og:title" content="LUFRANEM JEWELRY">
 <meta property="og:description" content="Joyería fina en oro y plata 925. Pide por WhatsApp.">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -379,16 +379,16 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
         <div class="cta"><a class="btn wa" data-wa="Hola, necesito ayuda para saber mi talla de anillo.">Pedir ayuda con mi talla</a></div>
       </div>
       <table class="reveal">
-        <thead><tr><th>Talla</th><th>Diámetro</th><th>Contorno</th></tr></thead>
+        <thead><tr><th>Talla (US)</th><th>Diámetro</th><th>Contorno</th></tr></thead>
         <tbody>
-          <tr><td>6</td><td>16,5 mm</td><td>51,8 mm</td></tr>
-          <tr><td>8</td><td>17,1 mm</td><td>53,8 mm</td></tr>
-          <tr><td>10</td><td>17,8 mm</td><td>55,8 mm</td></tr>
-          <tr><td>12</td><td>18,4 mm</td><td>57,8 mm</td></tr>
-          <tr><td>14</td><td>19,1 mm</td><td>59,8 mm</td></tr>
-          <tr><td>16</td><td>19,7 mm</td><td>61,8 mm</td></tr>
-          <tr><td>18</td><td>20,4 mm</td><td>63,8 mm</td></tr>
-          <tr><td>20</td><td>21,0 mm</td><td>65,8 mm</td></tr>
+          <tr><td>5</td><td>15,7 mm</td><td>49,3 mm</td></tr>
+          <tr><td>6</td><td>16,5 mm</td><td>51,9 mm</td></tr>
+          <tr><td>7</td><td>17,3 mm</td><td>54,4 mm</td></tr>
+          <tr><td>8</td><td>18,1 mm</td><td>57,0 mm</td></tr>
+          <tr><td>9</td><td>18,9 mm</td><td>59,5 mm</td></tr>
+          <tr><td>10</td><td>19,8 mm</td><td>62,1 mm</td></tr>
+          <tr><td>11</td><td>20,6 mm</td><td>64,6 mm</td></tr>
+          <tr><td>12</td><td>21,4 mm</td><td>67,2 mm</td></tr>
         </tbody>
       </table>
     </div>
@@ -480,7 +480,7 @@ let S,P;
 try{
   [S,P]=await Promise.all([fetch("content/sitio.json").then(r=>r.json()),fetch("content/productos.json").then(r=>r.json())]);
 }catch(e){document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:40px;text-align:center">No se pudo cargar el contenido. Abre la página desde un servidor web (por ejemplo GitHub Pages).</p>');return}
-const CUR=S.moneda||"Bs";
+const CUR=S.moneda||"RD$";
 const money=n=>CUR+" "+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".");
 const METAL={oro:["#f6e3a8","#c9a24a","#7a5a1e","Oro"],plata:["#fbfbfc","#b9bec7","#666b74","Plata 925"],rosa:["#f8d9cb","#c98c76","#86503f","Oro rosa"]};
 const waLink=t=>"https://wa.me/"+String(S.whatsapp).replace(/\D/g,"")+"?text="+encodeURIComponent(t);
