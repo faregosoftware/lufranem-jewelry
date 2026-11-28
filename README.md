@@ -1,9 +1,9 @@
 # LUFRANEM JEWELRY
 
-Sitio web de la joyería LUFRANEM JEWELRY: presentación de la marca, catálogo de joyas con bolsa de compras y pedidos por WhatsApp.
+Sitio web de la joyería LUFRANEM JEWELRY: presentación de la marca, catálogo de joyas con compras y pedidos por WhatsApp.
 
 ## Estructura de la página
-1. **Encabezado**: logo, menú (Inicio, Colecciones, Catálogo, Nosotros, Servicios, Contacto) y bolsa de compras.
+1. **Encabezado**: logo, menú (Inicio, Colecciones, Catálogo, Nosotros, Servicios, Contacto) y compras.
 2. **Portada**: diapositivas que cambian solas (con foto de fondo o dibujo de joya).
 3. **Beneficios**: materiales certificados, garantía, listo para regalar, atención personal.
 4. **Colecciones**: Anillos, Collares, Aretes, Pulseras, Relojes; cada recuadro filtra el catálogo.
@@ -17,7 +17,7 @@ Sitio web de la joyería LUFRANEM JEWELRY: presentación de la marca, catálogo 
 10. **Visítanos**: dirección, teléfono, horario con "Abierto/Cerrado ahora" y "Cómo llegar".
 11. **Pie de página** con redes sociales.
 
-La bolsa arma el mensaje con las joyas, cantidades, total, nombre, entrega y notas (talla, grabado) y lo abre en WhatsApp.
+El carrito de compras arma el mensaje con las joyas, cantidades, total, nombre, entrega y notas (talla, grabado) y lo abre en WhatsApp.
 
 ## Cómo editar el contenido (panel Pages CMS)
 Todo el contenido vive en dos archivos:

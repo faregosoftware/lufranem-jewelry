@@ -59,31 +59,34 @@ button{cursor:pointer}
 .topline{background:var(--night);color:#cbbfae;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center;padding:9px 16px}
 .topline b{color:var(--gold2);font-weight:500}
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:24px;max-width:1280px;margin:0 auto;padding:12px max(3vw,16px)}
+.bar{display:flex;align-items:center;gap:20px;max-width:1280px;margin:0 auto;padding:12px max(3vw,16px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
 .brand .dia{height:64px;width:auto}
-.brand .txt{height:66px;width:auto}
+.brand .txt{height:56px;width:auto;display:block;margin-inline:auto}
+.brand .bt{display:flex;flex-direction:column;align-items:center}
+.brand .tag2{font:italic 500 14px/1.1 var(--serif);color:var(--goldd);letter-spacing:.02em;white-space:nowrap;margin-top:3px}
 .bar{padding-top:14px;padding-bottom:14px}
 nav{display:flex;gap:4px;margin-inline-start:auto}
-nav a{flex:none;text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:10px 11px;position:relative;white-space:nowrap}
+nav a{flex:none;text-decoration:none;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:10px 9px;position:relative;white-space:nowrap}
 nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
 nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .cartbtn{position:relative;display:flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;padding:10px 16px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
 .cartbtn:hover{background:var(--ink);color:var(--paper)}
-.cartbtn svg{flex:none}
+.cartbtn{flex:none}.cartbtn svg{flex:none}
 .count{background:var(--gold);color:#fff;border-radius:999px;font-size:11px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px;letter-spacing:0}
-.menubtn{display:none;border:0;background:none;padding:8px}
-@media(max-width:1260px){
+.menubtn{display:none;border:0;background:none;padding:8px;flex:none}
+@media(max-width:1380px){
   .menubtn{display:block;margin-inline-start:auto}
   nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 16px 18px;display:none}
   nav.open{display:flex}
   nav a{padding:14px 4px;border-bottom:1px solid var(--line)}
   nav a::after{display:none}
   .cartbtn .lbl{display:none}
-  .brand .dia{height:46px}.brand .txt{height:48px}
+  .brand .dia{height:46px}.brand .txt{height:40px}.brand .tag2{font-size:11.5px}
   .bar{gap:12px}
 }
-@media(max-width:400px){.brand .dia{height:36px}.brand .txt{height:38px}.cartbtn{padding:10px 12px}
+@media(max-width:340px){.brand .tag2{display:none}.brand .dia{height:26px}}
+@media(max-width:460px){.bar{gap:6px;padding-inline:10px}.brand{gap:6px}.brand .dia{height:30px}.brand .txt{height:30px}.brand .tag2{font-size:9.5px}.menubtn{padding:6px}.cartbtn{padding:10px 12px}
 }
 
 /* ---------- portada ---------- */
@@ -281,13 +284,13 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
 </head>
 <body>
 
-<div class="topline"><b>“Pequeños detalles, grandes momentos”</b> · Plata 925 · Pedidos por WhatsApp</div>
+<div class="topline"><b>Plata 925</b> · Santiago, República Dominicana · Pedidos por WhatsApp</div>
 
 <header>
   <div class="bar">
     <a class="brand" href="#inicio" aria-label="LUFRANEM JEWELRY, inicio">
       <img class="dia" src="logo-diamante.png" alt="">
-      <img class="txt" src="logo-texto.png" alt="LUFRANEM JEWELRY">
+      <span class="bt"><img class="txt" src="logo-texto.png" alt="LUFRANEM JEWELRY"><span class="tag2">“Pequeños detalles, grandes momentos”</span></span>
     </a>
     <button class="menubtn" id="menubtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
@@ -301,9 +304,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
       <a href="#videos">Videos</a>
       <a href="#visitanos">Contacto</a>
     </nav>
-    <button class="cartbtn" id="cartbtn" aria-label="Abrir bolsa de compras">
+    <button class="cartbtn" id="cartbtn" aria-label="Abrir compras">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-      <span class="lbl">Bolsa</span><span class="count" id="count">0</span>
+      <span class="lbl">Compras</span><span class="count" id="count">0</span>
     </button>
   </div>
 </header>
@@ -334,7 +337,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
       <div class="reveal">
         <div class="eyebrow">Catálogo</div>
         <h2>Nuestras joyas</h2>
-        <p class="lead" style="margin-top:16px">Agrega a tu bolsa y envíanos el pedido por WhatsApp. Las piezas marcadas “a consulta” se cotizan según talla, grabado o piedra.</p>
+        <p class="lead" style="margin-top:16px">Agrega a tus compras y envíanos el pedido por WhatsApp. Las piezas marcadas “a consulta” se cotizan según talla, grabado o piedra.</p>
       </div>
       <div class="tools">
         <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
@@ -472,8 +475,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
 </a>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Bolsa de compras" aria-hidden="true">
-  <div class="dhead"><h3>Tu bolsa</h3><button class="x" id="close" aria-label="Cerrar">×</button></div>
+<aside class="drawer" id="drawer" aria-label="Tus compras" aria-hidden="true">
+  <div class="dhead"><h3>Tus compras</h3><button class="x" id="close" aria-label="Cerrar">×</button></div>
   <div class="items" id="items"></div>
   <div class="dfoot" id="dfoot">
     <div class="total"><span>Total</span><b id="total">0</b></div>
@@ -627,17 +630,17 @@ $("#fcontact").innerHTML=`<li><a data-wa="Hola LUFRANEM JEWELRY">WhatsApp ${esc(
 $("#yr").textContent=new Date().getFullYear();
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 
-/* ---------- bolsa de compras ---------- */
+/* ---------- compras ---------- */
 let cart={};try{cart=JSON.parse(localStorage.getItem("lufranem-cart")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("lufranem-cart",JSON.stringify(cart))}catch(e){}};
 const byId=id=>prods.find(p=>p.id==id);
 Object.keys(cart).forEach(k=>{if(!byId(k))delete cart[k]});
 function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2200)}
-function add(id){cart[id]=(cart[id]||0)+1;save();drawCart();toast("“"+byId(id).nombre+"” se agregó a tu bolsa")}
+function add(id){cart[id]=(cart[id]||0)+1;save();drawCart();toast("“"+byId(id).nombre+"” se agregó a tus compras")}
 function drawCart(){
   const ids=Object.keys(cart),n=ids.reduce((s,k)=>s+cart[k],0),tot=ids.reduce((s,k)=>s+cart[k]*byId(k).precio,0);
   $("#count").textContent=n;$("#total").textContent=money(tot);$("#dfoot").style.display=n?"grid":"none";
-  $("#items").innerHTML=n?ids.map(k=>{const p=byId(k);return`<div class="item"><div class="th">${pic(p)}</div><div><b>${esc(p.nombre)}</b><small>${money(p.precio)}</small><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button><span>${cart[k]}</span><button data-q="${k}" data-d="1" aria-label="Agregar uno">+</button></div></div><button class="rm" data-rm="${k}">Quitar</button></div>`}).join(""):`<div class="empty"><p>Tu bolsa está vacía.</p><a class="btn line sm" href="#catalogo" id="gocat">Ver catálogo</a></div>`;
+  $("#items").innerHTML=n?ids.map(k=>{const p=byId(k);return`<div class="item"><div class="th">${pic(p)}</div><div><b>${esc(p.nombre)}</b><small>${money(p.precio)}</small><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button><span>${cart[k]}</span><button data-q="${k}" data-d="1" aria-label="Agregar uno">+</button></div></div><button class="rm" data-rm="${k}">Quitar</button></div>`}).join(""):`<div class="empty"><p>Aún no has agregado compras.</p><a class="btn line sm" href="#catalogo" id="gocat">Ver catálogo</a></div>`;
 }
 $("#items").addEventListener("click",e=>{const q=e.target.closest("[data-q]"),r=e.target.closest("[data-rm]");
   if(q){const k=q.dataset.q;cart[k]+=+q.dataset.d;if(cart[k]<=0)delete cart[k]}if(r)delete cart[r.dataset.rm];if(e.target.id==="gocat")openCart(false);save();drawCart()});
