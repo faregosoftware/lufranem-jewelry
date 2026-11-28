@@ -300,6 +300,10 @@ content:
             label: Búsqueda para Google Maps
             description: Lo que se busca al tocar "Cómo llegar". Incluye la ciudad.
             type: string
+          - name: coordenadas
+            label: Coordenadas del mapa (latitud,longitud)
+            description: Ejemplo 19.485806,-70.741694. Tiene prioridad sobre la búsqueda.
+            type: string
           - name: telefono
             label: Teléfono
             type: string

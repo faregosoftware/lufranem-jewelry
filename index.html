@@ -219,6 +219,8 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .store dd a{text-decoration:none;border-bottom:1px solid var(--lined)}
 .hours div{display:flex;justify-content:space-between;gap:20px;max-width:300px}
 @media(max-width:860px){.visit{grid-template-columns:1fr}}
+.map{margin-top:50px;border:1px solid var(--lined);padding:10px;height:clamp(300px,42vw,440px)}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) contrast(1.05)}
 
 /* ---------- pie ---------- */
 footer{background:#0d0b0a;color:#a99d8f;padding:64px max(5vw,18px) 30px;font-size:14px}
@@ -433,6 +435,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
         </dl>
       </div>
     </div>
+    <div class="wrap map reveal" id="map"></div>
     <p class="wrap note" id="aviso" style="color:#8f8476;text-align:center;margin-top:50px"></p>
   </section>
 </main>
@@ -594,7 +597,9 @@ $("#st-n").textContent=T.nombre;$("#st-d").textContent=T.direccion;
 $("#st-t").innerHTML=`<a href="tel:${esc(T.telefono.replace(/[^\d+]/g,""))}">${esc(T.telefono)}</a>`;
 $("#st-c").innerHTML=S.correo?`<a href="mailto:${esc(S.correo)}">${esc(S.correo)}</a>`:"—";
 $("#st-h").innerHTML=T.horario.map(h=>`<div><span>${esc(h.dias)}</span><span>${h12(h.abre)} – ${h12(h.cierra)}</span></div>`).join("")+(T.horario.flatMap(h=>DAYS[h.dias]||[]).length<7?`<div><span>Otros días</span><span>Cerrado</span></div>`:"");
-$("#maplink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(T.busqueda_mapa||T.direccion);
+const mq=encodeURIComponent(T.coordenadas||T.busqueda_mapa||T.direccion);
+$("#maplink").href="https://www.google.com/maps/search/?api=1&query="+mq;
+$("#map").innerHTML=`<iframe title="Mapa: ${esc(T.nombre)}" src="https://maps.google.com/maps?q=${mq}&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
 function status(){const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),mm=s=>{const[a,b]=s.split(":");return+a*60+ +b};
   const open=T.horario.some(h=>(DAYS[h.dias]||[]).includes(d)&&m>=mm(h.abre)&&m<mm(h.cierra));const el=$("#st-s");el.className="status "+(open?"open":"closed");el.textContent=open?"Abierto ahora":"Cerrado ahora";}
 status();setInterval(status,60000);
