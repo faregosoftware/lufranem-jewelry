@@ -431,7 +431,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
           <dt>Dirección</dt><dd id="st-d"></dd>
           <dt>Teléfono</dt><dd id="st-t"></dd>
           <dt>Correo</dt><dd id="st-c"></dd>
-          <dt>Horario</dt><dd class="hours" id="st-h"></dd>
+          <dt>Horario<br><small style="letter-spacing:.1em;text-transform:none;color:#8f8476">hora RD</small></dt><dd class="hours" id="st-h"></dd>
         </dl>
       </div>
     </div>
@@ -600,7 +600,11 @@ $("#st-h").innerHTML=T.horario.map(h=>`<div><span>${esc(h.dias)}</span><span>${h
 const mq=encodeURIComponent(T.coordenadas||T.busqueda_mapa||T.direccion);
 $("#maplink").href="https://www.google.com/maps/search/?api=1&query="+mq;
 $("#map").innerHTML=`<iframe title="Mapa: ${esc(T.nombre)}" src="https://maps.google.com/maps?q=${mq}&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
-function status(){const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),mm=s=>{const[a,b]=s.split(":");return+a*60+ +b};
+function nowInStore(){const tz=S.zona_horaria||"America/Santo_Domingo";
+  try{const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+    return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday),m:(+p.hour%24)*60+ +p.minute}}
+  catch(e){const n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}}
+function status(){const{d,m}=nowInStore(),mm=s=>{const[a,b]=s.split(":");return+a*60+ +b};
   const open=T.horario.some(h=>(DAYS[h.dias]||[]).includes(d)&&m>=mm(h.abre)&&m<mm(h.cierra));const el=$("#st-s");el.className="status "+(open?"open":"closed");el.textContent=open?"Abierto ahora":"Cerrado ahora";}
 status();setInterval(status,60000);
 $("#aviso").textContent=S.aviso||"";
