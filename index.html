@@ -20,7 +20,7 @@
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font:300 16px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
@@ -61,24 +61,29 @@ button{cursor:pointer}
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:24px;max-width:1280px;margin:0 auto;padding:12px max(3vw,16px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
-.brand .dia{height:40px;width:auto}
-.brand .txt{height:42px;width:auto}
+.brand .dia{height:64px;width:auto}
+.brand .txt{height:66px;width:auto}
+.bar{padding-top:14px;padding-bottom:14px}
 nav{display:flex;gap:4px;margin-inline-start:auto}
-nav a{text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:10px 12px;position:relative;white-space:nowrap}
+nav a{flex:none;text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:10px 11px;position:relative;white-space:nowrap}
 nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
 nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .cartbtn{position:relative;display:flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;padding:10px 16px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
 .cartbtn:hover{background:var(--ink);color:var(--paper)}
+.cartbtn svg{flex:none}
 .count{background:var(--gold);color:#fff;border-radius:999px;font-size:11px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px;letter-spacing:0}
 .menubtn{display:none;border:0;background:none;padding:8px}
-@media(max-width:1120px){
+@media(max-width:1260px){
   .menubtn{display:block;margin-inline-start:auto}
   nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 16px 18px;display:none}
   nav.open{display:flex}
   nav a{padding:14px 4px;border-bottom:1px solid var(--line)}
   nav a::after{display:none}
   .cartbtn .lbl{display:none}
-  .brand .dia{height:32px}.brand .txt{height:34px}
+  .brand .dia{height:46px}.brand .txt{height:48px}
+  .bar{gap:12px}
+}
+@media(max-width:400px){.brand .dia{height:36px}.brand .txt{height:38px}.cartbtn{padding:10px 12px}
 }
 
 /* ---------- portada ---------- */
