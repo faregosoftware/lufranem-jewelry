@@ -481,7 +481,7 @@ try{
   [S,P]=await Promise.all([fetch("content/sitio.json").then(r=>r.json()),fetch("content/productos.json").then(r=>r.json())]);
 }catch(e){document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:40px;text-align:center">No se pudo cargar el contenido. Abre la página desde un servidor web (por ejemplo GitHub Pages).</p>');return}
 const CUR=S.moneda||"RD$";
-const money=n=>CUR+" "+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const money=n=>CUR+" "+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",");
 const METAL={oro:["#f6e3a8","#c9a24a","#7a5a1e","Oro"],plata:["#fbfbfc","#b9bec7","#666b74","Plata 925"],rosa:["#f8d9cb","#c98c76","#86503f","Oro rosa"]};
 const waLink=t=>"https://wa.me/"+String(S.whatsapp).replace(/\D/g,"")+"?text="+encodeURIComponent(t);
 
