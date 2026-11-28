@@ -134,6 +134,30 @@
       "visible": true
     },
     {
+      "nombre": "Reloj cronógrafo LIGE",
+      "categoria": "Relojes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Cronógrafo de caballero en acero inoxidable con bisel negro giratorio, esfera esqueleto y fechador.",
+      "foto": "fotos/reloj-cronografo-negro-plateado.jpg",
+      "dibujo": "watch",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Reloj cronógrafo Lamborghini",
+      "categoria": "Relojes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Cronógrafo con caja dorada, esfera blanca con detalles en oro rosa y pulso combinado plateado y oro rosa.",
+      "foto": "fotos/reloj-cronografo-dorado-oro-rosa.jpg",
+      "dibujo": "watch",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Reloj con circonias",
       "categoria": "Relojes",
       "precio": 0,

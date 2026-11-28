@@ -59,9 +59,9 @@
     },
     {
       "nombre": "Perfumes",
-      "texto": "Fragancias originales",
+      "texto": "Fragancias originales de las mejores marcas",
       "dibujo": "drops",
-      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg"
+      "foto": "fotos/vitrina-perfumes.jpg"
     }
   ],
   "nosotros": {
@@ -120,6 +120,14 @@
     }
   ],
   "galeria": [
+    {
+      "foto": "fotos/vitrina-perfumes.jpg",
+      "titulo": "Nuestra vitrina de perfumes"
+    },
+    {
+      "foto": "fotos/relojes-exhibidor.jpg",
+      "titulo": "Relojes de caballero"
+    },
     {
       "foto": "fotos/cruz-circonias.jpg",
       "titulo": "Cruz con circonias"
