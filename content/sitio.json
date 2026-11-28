@@ -8,75 +8,210 @@
   "tiktok": "",
   "portada": [
     {
-      "foto": "",
-      "eyebrow": "Joyería fina",
+      "foto": "fotos/cruz-circonias.jpg",
+      "eyebrow": "Joyería en plata 925",
       "titulo": "Piezas que cuentan tu historia",
-      "texto": "Anillos, collares, aretes y pulseras en oro y plata 925, elegidos uno a uno para acompañarte toda la vida.",
-      "boton": "Ver colección",
+      "texto": "Cadenas, cruces, medallas, anillos y juegos con circonias, elegidos uno a uno para acompañarte toda la vida.",
+      "boton": "Ver catálogo",
       "destino": "Productos",
       "categoria": "Todos"
     },
     {
-      "foto": "",
-      "eyebrow": "Compromiso y matrimonio",
-      "titulo": "El anillo para el sí más importante",
-      "texto": "Solitarios, cintillos y argollas de matrimonio. Te asesoramos con la talla y el grabado.",
-      "boton": "Ver anillos",
+      "foto": "fotos/juego-corazon-azul.jpg",
+      "eyebrow": "Juegos completos",
+      "titulo": "Corazones que enamoran",
+      "texto": "Anillo, aretes y collar a juego, con piedra de color y halo de circonias. El regalo perfecto.",
+      "boton": "Ver juegos",
       "destino": "Productos",
-      "categoria": "Anillos"
+      "categoria": "Juegos"
     },
     {
-      "foto": "",
-      "eyebrow": "Diseño a medida",
-      "titulo": "Creamos la joya que imaginas",
-      "texto": "Cuéntanos tu idea y la hacemos realidad: iniciales, fechas, piedras y acabados a tu gusto.",
+      "foto": "fotos/juego-corazones-circonias.jpg",
+      "eyebrow": "Para brillar",
+      "titulo": "Brillo en cada detalle",
+      "texto": "Collares y pulseras cubiertos de circonias para ocasiones especiales.",
       "boton": "Escríbenos por WhatsApp",
       "destino": "WhatsApp",
       "categoria": "Todos"
     }
   ],
   "colecciones": [
-    { "nombre": "Anillos", "texto": "Compromiso, argollas y anillos de moda", "dibujo": "ring", "foto": "" },
-    { "nombre": "Collares", "texto": "Cadenas, dijes y gargantillas", "dibujo": "necklace", "foto": "" },
-    { "nombre": "Aretes", "texto": "Topos, argollas y colgantes", "dibujo": "earrings", "foto": "" },
-    { "nombre": "Pulseras", "texto": "Esclavas, tejidas y con dijes", "dibujo": "bracelet", "foto": "" },
-    { "nombre": "Relojes", "texto": "Clásicos y de vestir", "dibujo": "watch", "foto": "" }
+    {
+      "nombre": "Anillos",
+      "texto": "Corazones con halo y piedras de color",
+      "dibujo": "ring",
+      "foto": "fotos/anillos-corazon-colores.jpg"
+    },
+    {
+      "nombre": "Juegos",
+      "texto": "Collar, aretes y anillo a juego",
+      "dibujo": "necklace",
+      "foto": "fotos/juego-corazon-rojo.jpg"
+    },
+    {
+      "nombre": "Dijes y cruces",
+      "texto": "Cruces, medallas y dijes",
+      "dibujo": "necklace",
+      "foto": "fotos/medalla-circonias-2.jpg"
+    },
+    {
+      "nombre": "Cadenas",
+      "texto": "Barbada, cubana, marinera y más",
+      "dibujo": "chain",
+      "foto": "fotos/cadenas-plata.jpg"
+    },
+    {
+      "nombre": "Relojes",
+      "texto": "Clásicos de dama y caballero",
+      "dibujo": "watch",
+      "foto": "fotos/relojes-dama.jpg"
+    }
   ],
   "nosotros": {
     "titulo": "Nuestra historia",
     "subtitulo": "Joyería con alma, hecha para durar",
-    "foto": "",
+    "foto": "fotos/cadena-cruz.jpg",
     "parrafos": [
       "LUFRANEM JEWELRY nace del gusto por las piezas bien hechas: joyas que se regalan con emoción y se llevan con orgullo durante años.",
-      "Seleccionamos cada pieza por su material, su acabado y su diseño. Trabajamos oro y plata 925 certificados, y te acompañamos antes y después de la compra con ajuste de talla, limpieza y garantía."
+      "Trabajamos principalmente plata 925, con cadenas, cruces, medallas, anillos y juegos con circonias, además de relojes. Te acompañamos antes y después de la compra con ajuste de talla, grabado, limpieza y garantía."
     ]
   },
   "mision": "Ofrecer joyas de calidad y diseño, con atención cercana y honesta, para que cada cliente encuentre la pieza perfecta para su momento.",
   "vision": "Ser la joyería de confianza de las familias que celebran sus momentos importantes con piezas que perduran.",
   "valores": [
-    { "nombre": "Autenticidad", "texto": "Materiales certificados y precios claros." },
-    { "nombre": "Detalle", "texto": "Cuidamos cada acabado como si fuera nuestro." },
-    { "nombre": "Cercanía", "texto": "Te asesoramos sin prisa y con sinceridad." },
-    { "nombre": "Compromiso", "texto": "Respondemos por cada pieza que vendemos." }
+    {
+      "nombre": "Autenticidad",
+      "texto": "Materiales certificados y precios claros."
+    },
+    {
+      "nombre": "Detalle",
+      "texto": "Cuidamos cada acabado como si fuera nuestro."
+    },
+    {
+      "nombre": "Cercanía",
+      "texto": "Te asesoramos sin prisa y con sinceridad."
+    },
+    {
+      "nombre": "Compromiso",
+      "texto": "Respondemos por cada pieza que vendemos."
+    }
   ],
   "servicios": [
-    { "titulo": "Grabado personalizado", "texto": "Nombres, fechas e iniciales en anillos, dijes y pulseras." },
-    { "titulo": "Ajuste de talla", "texto": "Agrandamos o reducimos tu anillo para que quede perfecto." },
-    { "titulo": "Limpieza y mantenimiento", "texto": "Devolvemos el brillo a tus joyas de oro y plata." },
-    { "titulo": "Diseño a medida", "texto": "Creamos piezas únicas a partir de tu idea o boceto." },
-    { "titulo": "Reparaciones", "texto": "Soldadura de cadenas, cambio de broches y engaste de piedras." },
-    { "titulo": "Empaque de regalo", "texto": "Estuche y tarjeta para que llegue lista para regalar." }
+    {
+      "titulo": "Grabado personalizado",
+      "texto": "Nombres, fechas e iniciales en anillos, dijes y pulseras."
+    },
+    {
+      "titulo": "Ajuste de talla",
+      "texto": "Agrandamos o reducimos tu anillo para que quede perfecto."
+    },
+    {
+      "titulo": "Limpieza y mantenimiento",
+      "texto": "Devolvemos el brillo a tus joyas de oro y plata."
+    },
+    {
+      "titulo": "Diseño a medida",
+      "texto": "Creamos piezas únicas a partir de tu idea o boceto."
+    },
+    {
+      "titulo": "Reparaciones",
+      "texto": "Soldadura de cadenas, cambio de broches y engaste de piedras."
+    },
+    {
+      "titulo": "Empaque de regalo",
+      "texto": "Estuche y tarjeta para que llegue lista para regalar."
+    }
   ],
-  "galeria": [],
+  "galeria": [
+    {
+      "foto": "fotos/cruz-circonias.jpg",
+      "titulo": "Cruz con circonias"
+    },
+    {
+      "foto": "fotos/juego-corazones-circonias.jpg",
+      "titulo": "Collar y pulsera de corazones"
+    },
+    {
+      "foto": "fotos/medalla-circonias.jpg",
+      "titulo": "Medalla con circonias"
+    },
+    {
+      "foto": "fotos/juego-corazon-azul-2.jpg",
+      "titulo": "Juego corazón azul"
+    },
+    {
+      "foto": "fotos/cadenas-plata.jpg",
+      "titulo": "Cadenas de plata 925"
+    },
+    {
+      "foto": "fotos/anillos-corazon-colores.jpg",
+      "titulo": "Anillos corazón"
+    }
+  ],
   "tienda": {
     "nombre": "LUFRANEM JEWELRY",
     "direccion": "Dirección de la tienda (por confirmar)",
     "busqueda_mapa": "LUFRANEM JEWELRY",
     "telefono": "+591 700-00000",
     "horario": [
-      { "dias": "Lunes a viernes", "abre": "09:00", "cierra": "19:00" },
-      { "dias": "Sábado", "abre": "09:30", "cierra": "14:00" }
+      {
+        "dias": "Lunes a viernes",
+        "abre": "09:00",
+        "cierra": "19:00"
+      },
+      {
+        "dias": "Sábado",
+        "abre": "09:30",
+        "cierra": "14:00"
+      }
     ]
   },
-  "aviso": "Textos, precios y datos de contacto de ejemplo: se reemplazan con la información real de la joyería."
+  "aviso": "Precios, dirección y datos de contacto de ejemplo: se reemplazan con la información real de la joyería.",
+  "videos": [
+    {
+      "video": "videos/video-7.mp4",
+      "poster": "videos/video-7.jpg",
+      "titulo": "Collar con nombre personalizado"
+    },
+    {
+      "video": "videos/video-1.mp4",
+      "poster": "videos/video-1.jpg",
+      "titulo": "Medalla con cadena"
+    },
+    {
+      "video": "videos/video-2.mp4",
+      "poster": "videos/video-2.jpg",
+      "titulo": "Juego corazón"
+    },
+    {
+      "video": "videos/video-6.mp4",
+      "poster": "videos/video-6.jpg",
+      "titulo": "Anillos con piedras"
+    },
+    {
+      "video": "videos/video-3.mp4",
+      "poster": "videos/video-3.jpg",
+      "titulo": "Relojes de caballero"
+    },
+    {
+      "video": "videos/video-4.mp4",
+      "poster": "videos/video-4.jpg",
+      "titulo": "Reloj con circonias"
+    },
+    {
+      "video": "videos/video-8.mp4",
+      "poster": "videos/video-8.jpg",
+      "titulo": "Collar con nombre"
+    },
+    {
+      "video": "videos/video-9.mp4",
+      "poster": "videos/video-9.jpg",
+      "titulo": "Collar con nombre"
+    },
+    {
+      "video": "videos/video-5.mp4",
+      "poster": "videos/video-5.jpg",
+      "titulo": "Perfumes"
+    }
+  ]
 }

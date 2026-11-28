@@ -5,6 +5,11 @@ media:
     input: fotos
     output: fotos
     extensions: [jpg, jpeg, png, webp, svg]
+  - name: videos
+    label: Videos
+    input: videos
+    output: videos
+    extensions: [mp4, webm, jpg, jpeg, png]
 
 content:
   # ---------------------------------------------------------------- PRODUCTOS
@@ -32,7 +37,7 @@ content:
             label: Categoría
             type: select
             options:
-              values: [Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+              values: [Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
           - name: metal
             label: Material
             type: select
@@ -163,7 +168,7 @@ content:
             label: Categoría a mostrar (si lleva a Productos)
             type: select
             options:
-              values: [Todos, Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+              values: [Todos, Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
 
       - name: colecciones
         label: Colecciones (recuadros de categorías)
@@ -177,7 +182,7 @@ content:
             label: Categoría
             type: select
             options:
-              values: [Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+              values: [Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
           - name: texto
             label: Texto corto
             type: string
@@ -257,6 +262,28 @@ content:
             type: image
           - name: titulo
             label: Pie de foto
+            type: string
+
+      - name: videos
+        label: Videos (vacío = sección oculta)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titulo}"
+        fields:
+          - name: video
+            label: Video (MP4 vertical, idealmente menos de 10 MB)
+            type: file
+            options:
+              media: videos
+          - name: poster
+            label: Imagen de portada del video
+            type: image
+            options:
+              media: videos
+          - name: titulo
+            label: Título
             type: string
 
       - name: tienda
