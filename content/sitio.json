@@ -15,6 +15,15 @@
       "boton": "Ver catálogo",
       "destino": "Productos",
       "categoria": "Todos"
+    },
+    {
+      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg",
+      "eyebrow": "Fragancias originales",
+      "titulo": "Perfumes que dejan huella",
+      "texto": "Jean Paul Gaultier, Paco Rabanne, Hugo Boss y más. Fragancias originales para regalar o darte un gusto.",
+      "boton": "Ver perfumes",
+      "destino": "Productos",
+      "categoria": "Perfumes"
     }
   ],
   "colecciones": [
