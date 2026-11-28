@@ -1,0 +1,297 @@
+# Panel de contenido de LUFRANEM JEWELRY (Pages CMS: https://app.pagescms.org)
+media:
+  - name: fotos
+    label: Fotos
+    input: fotos
+    output: fotos
+    extensions: [jpg, jpeg, png, webp, svg]
+
+content:
+  # ---------------------------------------------------------------- PRODUCTOS
+  - name: productos
+    label: Joyas (catálogo)
+    type: file
+    path: content/productos.json
+    fields:
+      - name: nota
+        label: Nota debajo del catálogo (déjala vacía para quitarla)
+        type: string
+      - name: productos
+        label: Lista de joyas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nombre} · {categoria}"
+        fields:
+          - name: nombre
+            label: Nombre de la joya
+            type: string
+            required: true
+          - name: categoria
+            label: Categoría
+            type: select
+            options:
+              values: [Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+          - name: metal
+            label: Material
+            type: select
+            options:
+              values:
+                - name: oro
+                  label: Oro
+                - name: plata
+                  label: Plata 925
+                - name: rosa
+                  label: Oro rosa
+          - name: precio
+            label: Precio
+            description: Si es 0, se muestra "Precio a consulta".
+            type: number
+          - name: venta_en_linea
+            label: Se vende en línea
+            description: Activado = botón "Agregar". Desactivado = botón "Consultar" por WhatsApp y el precio se muestra como "desde".
+            type: boolean
+          - name: descripcion
+            label: Descripción corta
+            type: text
+          - name: foto
+            label: Foto de la joya (cuadrada, fondo claro)
+            description: Si no subes foto, se muestra el dibujo elegido abajo.
+            type: image
+          - name: dibujo
+            label: Dibujo (si no hay foto)
+            type: select
+            options:
+              values:
+                - name: solitaire
+                  label: Anillo con piedra
+                - name: band
+                  label: Argollas de matrimonio
+                - name: eternity
+                  label: Cintillo con piedras
+                - name: chain
+                  label: Cadena
+                - name: pendant
+                  label: Collar con dije corazón
+                - name: initial
+                  label: Dije de inicial
+                - name: pearls
+                  label: Collar de perlas
+                - name: studs
+                  label: Aretes topo
+                - name: hoops
+                  label: Argollas (aretes)
+                - name: drops
+                  label: Aretes colgantes
+                - name: bangle
+                  label: Esclava
+                - name: tennis
+                  label: Pulsera tenis
+                - name: charms
+                  label: Pulsera de dijes
+                - name: watch
+                  label: Reloj
+          - name: destacado
+            label: Destacado (aparece primero con etiqueta)
+            type: boolean
+          - name: visible
+            label: Mostrar en la web
+            description: Desactívalo para ocultar la joya sin borrarla.
+            type: boolean
+
+  # ---------------------------------------------------------- TEXTOS Y FOTOS
+  - name: sitio
+    label: Textos, fotos y contacto
+    type: file
+    path: content/sitio.json
+    fields:
+      - name: whatsapp
+        label: WhatsApp para pedidos (solo números, con código de país)
+        description: Ejemplo 59171234567. Aquí llegan los pedidos y consultas.
+        type: string
+      - name: whatsapp_visible
+        label: WhatsApp como se muestra en la web
+        type: string
+      - name: moneda
+        label: Moneda (como se muestra antes del precio)
+        description: Ejemplo Bs, $, RD$
+        type: string
+      - name: correo
+        label: Correo
+        type: string
+      - name: instagram
+        label: Enlace de Instagram (vacío para ocultar)
+        type: string
+      - name: facebook
+        label: Enlace de Facebook (vacío para ocultar)
+        type: string
+      - name: tiktok
+        label: Enlace de TikTok (vacío para ocultar)
+        type: string
+
+      - name: portada
+        label: Portada (diapositivas que cambian solas)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titulo}"
+        fields:
+          - name: foto
+            label: Foto de fondo (opcional, horizontal, 1600 px o más)
+            description: Sin foto se muestra un dibujo de joya sobre fondo negro.
+            type: image
+          - name: eyebrow
+            label: Texto pequeño arriba del título
+            type: string
+          - name: titulo
+            label: Título (la última palabra sale en dorado)
+            type: string
+          - name: texto
+            label: Texto
+            type: text
+          - name: boton
+            label: Texto del botón
+            type: string
+          - name: destino
+            label: El botón lleva a
+            type: select
+            options:
+              values: [Productos, WhatsApp, Contacto, Servicios, Colecciones, Galería]
+          - name: categoria
+            label: Categoría a mostrar (si lleva a Productos)
+            type: select
+            options:
+              values: [Todos, Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+
+      - name: colecciones
+        label: Colecciones (recuadros de categorías)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nombre}"
+        fields:
+          - name: nombre
+            label: Categoría
+            type: select
+            options:
+              values: [Anillos, Collares, Aretes, Pulseras, Relojes, Juegos, Otros]
+          - name: texto
+            label: Texto corto
+            type: string
+          - name: foto
+            label: Foto (vertical, opcional)
+            type: image
+          - name: dibujo
+            label: Dibujo (si no hay foto)
+            type: select
+            options:
+              values: [ring, necklace, earrings, bracelet, watch, chain, pearls, hoops, studs]
+
+      - name: nosotros
+        label: Nuestra historia
+        type: object
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+          - name: subtitulo
+            label: Subtítulo
+            type: string
+          - name: foto
+            label: Foto (vertical, opcional)
+            type: image
+          - name: parrafos
+            label: Párrafos
+            type: text
+            list: true
+
+      - name: mision
+        label: Misión
+        type: text
+      - name: vision
+        label: Visión
+        type: text
+      - name: valores
+        label: Valores
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{nombre}"
+        fields:
+          - name: nombre
+            label: Valor
+            type: string
+          - name: texto
+            label: Explicación
+            type: string
+
+      - name: servicios
+        label: Servicios
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titulo}"
+        fields:
+          - name: titulo
+            label: Servicio
+            type: string
+          - name: texto
+            label: Descripción
+            type: string
+
+      - name: galeria
+        label: Galería (vacía = sección oculta)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{titulo}"
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+          - name: titulo
+            label: Pie de foto
+            type: string
+
+      - name: tienda
+        label: Tienda
+        type: object
+        fields:
+          - name: nombre
+            label: Nombre
+            type: string
+          - name: direccion
+            label: Dirección
+            type: string
+          - name: busqueda_mapa
+            label: Búsqueda para Google Maps
+            description: Lo que se busca al tocar "Cómo llegar". Incluye la ciudad.
+            type: string
+          - name: telefono
+            label: Teléfono
+            type: string
+          - name: horario
+            label: Horario
+            type: object
+            list: true
+            fields:
+              - name: dias
+                label: Días
+                type: select
+                options:
+                  values: [Lunes a viernes, Lunes a sábado, Sábado, Domingo, Lunes a domingo]
+              - name: abre
+                label: Abre (24 h, ej. 09:00)
+                type: string
+              - name: cierra
+                label: Cierra (24 h, ej. 19:00)
+                type: string
+      - name: aviso
+        label: Aviso pequeño en contacto (vacío para quitarlo)
+        type: string

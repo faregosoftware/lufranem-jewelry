@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUFRANEM JEWELRY · Joyería fina</title>
+<meta name="description" content="LUFRANEM JEWELRY: anillos, collares, aretes, pulseras y relojes en oro y plata 925. Grabado, ajuste de talla y diseño a medida. Pedidos por WhatsApp.">
+<meta property="og:title" content="LUFRANEM JEWELRY">
+<meta property="og:description" content="Joyería fina en oro y plata 925. Pide por WhatsApp.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* LUFRANEM JEWELRY — negro carbón, marfil y dorado; Cormorant Garamond para títulos, Jost para todo lo demás. */
+:root{
+  --night:#14110f;--night2:#1f1a16;--ivory:#f7f2ea;--paper:#fffdf9;--ink:#1d1814;--soft:#6f655b;
+  --gold:#b8913f;--gold2:#d9bd7a;--goldd:#8a6a26;--line:#e6dccd;--lined:#3a322a;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 16px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h3{font-size:24px}
+p{margin:0 0 14px}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(64px,9vw,120px) max(5vw,18px)}
+.dark{background:var(--night);color:var(--ivory)}
+.ivory{background:var(--ivory)}
+.eyebrow{font:500 12px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.center{text-align:center}.center .eyebrow{justify-content:center}.center .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
+.lead{font-size:18px;color:var(--soft);max-width:620px}
+.dark .lead{color:#c9bfb2}
+.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 28px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:500 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--goldd);border-color:var(--goldd)}
+.btn.line{background:transparent;color:var(--gold)}
+.btn.line:hover{background:var(--gold);color:#fff}
+.dark .btn.line{color:var(--gold2);border-color:var(--gold2)}
+.dark .btn.line:hover{background:var(--gold2);color:var(--night)}
+.btn.wa{background:#1f7a4a;border-color:#1f7a4a}
+.btn.wa:hover{background:#17603a;border-color:#17603a}
+.btn.sm{min-height:40px;padding:10px 16px;font-size:12px;letter-spacing:.14em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.center .cta{justify-content:center}
+.note{font-size:13px;color:var(--soft);margin-top:26px}
+
+/* ---------- barra superior y encabezado ---------- */
+.topline{background:var(--night);color:#cbbfae;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center;padding:9px 16px}
+.topline b{color:var(--gold2);font-weight:500}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;max-width:1280px;margin:0 auto;padding:12px max(3vw,16px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:44px;height:44px}
+.brand span{display:flex;flex-direction:column;line-height:1}
+.brand b{font:500 22px/1 var(--serif);letter-spacing:.22em}
+.brand small{font-size:10px;letter-spacing:.5em;color:var(--gold);margin-top:5px}
+nav{display:flex;gap:4px;margin-inline-start:auto}
+nav a{text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;padding:10px 12px;position:relative;white-space:nowrap}
+nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+.cartbtn{position:relative;display:flex;align-items:center;gap:8px;border:1px solid var(--ink);background:transparent;padding:10px 16px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+.cartbtn:hover{background:var(--ink);color:var(--paper)}
+.count{background:var(--gold);color:#fff;border-radius:999px;font-size:11px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px;letter-spacing:0}
+.menubtn{display:none;border:0;background:none;padding:8px}
+@media(max-width:980px){
+  .menubtn{display:block;margin-inline-start:auto}
+  nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 16px 18px;display:none}
+  nav.open{display:flex}
+  nav a{padding:14px 4px;border-bottom:1px solid var(--line)}
+  nav a::after{display:none}
+  .cartbtn .lbl{display:none}
+  .brand b{font-size:18px;letter-spacing:.16em}
+}
+
+/* ---------- portada ---------- */
+.hero{position:relative;min-height:min(86vh,760px);display:grid;overflow:hidden;background:radial-gradient(ellipse at 72% 40%,#3a2e22 0%,var(--night) 62%)}
+.slide{grid-area:1/1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:4vw;padding:clamp(48px,8vw,96px) max(6vw,20px);opacity:0;visibility:hidden;transition:opacity 1s,visibility 1s;max-width:1320px;margin:0 auto;width:100%}
+.slide.on{opacity:1;visibility:visible}
+.slide .bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-1}
+.slide .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,15,.92) 0%,rgba(20,17,15,.6) 55%,rgba(20,17,15,.2) 100%)}
+.hero h1{font-size:clamp(44px,6.6vw,88px);color:var(--ivory);font-weight:400}
+.hero h1 em{color:var(--gold2)}
+.hero p{color:#d8cdbd;font-size:18px;max-width:520px;margin-top:22px}
+.hero .art{justify-self:center;width:min(440px,100%);aspect-ratio:1;position:relative}
+.hero .art::before{content:"";position:absolute;inset:8%;border:1px solid rgba(217,189,122,.25);border-radius:50%}
+.hero .art::after{content:"";position:absolute;inset:0;border:1px solid rgba(217,189,122,.12);border-radius:50%}
+.hero .art svg{position:absolute;inset:14%;width:72%;height:72%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.dots{position:absolute;bottom:28px;left:max(6vw,20px);display:flex;gap:10px;z-index:2}
+.dots button{width:34px;height:2px;border:0;padding:0;background:rgba(255,255,255,.3)}
+.dots button[aria-current=true]{background:var(--gold2)}
+@media(max-width:820px){.slide{grid-template-columns:1fr;text-align:left}.hero .art{width:min(260px,70%);order:-1}.hero{min-height:auto}}
+.hero .art svg.sparkle{position:absolute;inset:auto;color:var(--gold2);filter:none;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+
+/* ---------- beneficios ---------- */
+.perks{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.perk{padding:26px 20px;display:flex;gap:14px;align-items:center;border-inline-end:1px solid var(--line)}
+.perk:last-child{border:0}
+.perk svg{flex:none;width:30px;height:30px;color:var(--gold)}
+.perk b{display:block;font-weight:500;font-size:14px;letter-spacing:.06em}
+.perk span{font-size:13px;color:var(--soft)}
+@media(max-width:820px){.perks{grid-template-columns:1fr 1fr}.perk:nth-child(2){border:0}.perk:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:480px){.perks{grid-template-columns:1fr}.perk{border:0;border-bottom:1px solid var(--line)}}
+
+/* ---------- colecciones ---------- */
+.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:48px}
+.col{border:0;background:none;padding:0;text-align:center;color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.col .tile{width:100%}
+.col .tile{aspect-ratio:3/4;background:linear-gradient(160deg,#fbf7f0,#efe6d8);display:grid;place-items:center;position:relative;overflow:hidden;transition:transform .5s}
+.col .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.col .tile svg{width:62%;transition:transform .6s}
+.col:hover .tile svg{transform:scale(1.08) rotate(-3deg)}
+.col h3{margin-top:16px;font-size:26px}
+.col span{font-size:13.5px;color:var(--soft)}
+.col .more{display:inline-block;margin-top:8px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid currentColor;padding-bottom:2px}
+@media(max-width:980px){.cols{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.cols{grid-template-columns:1fr 1fr}}
+
+/* ---------- catálogo ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:40px 0 30px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:transparent;padding:8px 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.filters input,.filters select{border:1px solid var(--line);background:var(--paper);padding:10px 14px;min-height:42px;font-size:14px}
+.filters input{width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 22px}
+.card{display:flex;flex-direction:column}
+.card .pic{aspect-ratio:1;background:linear-gradient(160deg,#fbf7f0,#efe6d8);display:grid;place-items:center;position:relative;overflow:hidden}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card .pic svg{width:66%;transition:transform .6s}
+.card:hover .pic svg,.card:hover .pic img{transform:scale(1.06)}
+.tag{position:absolute;top:12px;left:12px;background:var(--night);color:var(--gold2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px}
+.card .metal{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:16px}
+.card h3{font-size:22px;margin-top:4px}
+.card p{font-size:14px;color:var(--soft);margin:6px 0 10px;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{font:500 22px/1 var(--serif)}
+.price small{font:400 12px var(--sans);color:var(--soft);letter-spacing:.06em}
+.empty{text-align:center;color:var(--soft);padding:40px 0}
+
+/* ---------- nosotros ---------- */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.frame{aspect-ratio:4/5;position:relative;background:linear-gradient(160deg,#2a221b,var(--night));display:grid;place-items:center}
+.frame::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,189,122,.4)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame .mono{font:italic 400 clamp(120px,16vw,220px)/1 var(--serif);color:var(--gold2);opacity:.9}
+.frame .since{position:absolute;bottom:40px;font-size:11px;letter-spacing:.4em;color:#cbbfae;text-transform:uppercase}
+.about h2{margin-bottom:8px}
+.about .sub{font:italic 400 24px/1.3 var(--serif);color:var(--gold);margin-bottom:22px}
+.mvv{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:1px;background:var(--lined);margin-top:clamp(50px,7vw,90px);border:1px solid var(--lined)}
+.mvv>div{background:var(--night);padding:36px 30px}
+.mvv h3{color:var(--gold2);font-size:28px;margin-bottom:14px}
+.mvv p{color:#cbbfae}
+.mvv ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.mvv li b{display:block;color:var(--ivory);font-weight:500;letter-spacing:.06em}
+.mvv li span{font-size:14px;color:#a99d8f}
+@media(max-width:860px){.about,.mvv{grid-template-columns:1fr}.frame{max-width:420px;width:100%;margin-inline:auto}}
+
+/* ---------- servicios ---------- */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:50px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.svc>div{padding:34px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s}
+.svc>div:hover{background:var(--paper)}
+.svc .n{font:italic 400 40px/1 var(--serif);color:var(--gold)}
+.svc h3{margin:14px 0 8px;font-size:25px}
+.svc p{font-size:15px;color:var(--soft);margin:0}
+@media(max-width:860px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.svc{grid-template-columns:1fr}}
+
+/* ---------- guía de tallas ---------- */
+.sizes{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.sizes table{width:100%;border-collapse:collapse;font-size:15px}
+.sizes th,.sizes td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:center}
+.sizes th{font-weight:500;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.sizes tbody tr:hover{background:var(--ivory)}
+@media(max-width:860px){.sizes{grid-template-columns:1fr}}
+
+/* ---------- galería ---------- */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:44px}
+.gal figure{margin:0;aspect-ratio:1;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:14px}
+
+/* ---------- visítanos ---------- */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px)}
+.store{border:1px solid var(--lined);padding:clamp(28px,4vw,46px)}
+.store h3{font-size:32px;color:var(--ivory)}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:14px 0 22px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.status.open{color:#7fd19b}.status.closed{color:#e59a8c}
+.store dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:0;color:#cbbfae}
+.store dt{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);padding-top:4px}
+.store dd{margin:0}
+.store dd a{text-decoration:none;border-bottom:1px solid var(--lined)}
+.hours div{display:flex;justify-content:space-between;gap:20px;max-width:300px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+
+/* ---------- pie ---------- */
+footer{background:#0d0b0a;color:#a99d8f;padding:64px max(5vw,18px) 30px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto}
+footer h4{font:500 11.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);margin:0 0 18px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
+footer .brand b{color:var(--ivory)}
+.social{display:flex;gap:10px;margin-top:20px}
+.social a{width:40px;height:40px;border:1px solid var(--lined);display:grid;place-items:center}
+.social a:hover{border-color:var(--gold2);color:var(--gold2)}
+.social svg{width:18px;height:18px}
+.copy{max-width:1200px;margin:46px auto 0;padding-top:22px;border-top:1px solid #241f1a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;letter-spacing:.08em}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+
+/* ---------- carrito ---------- */
+.scrim{position:fixed;inset:0;background:rgba(10,8,6,.55);z-index:40;opacity:0;visibility:hidden;transition:.3s}
+.scrim.on{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--paper);z-index:41;transform:translateX(100%);transition:transform .35s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dhead{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.dhead h3{font-size:28px}
+.x{border:0;background:none;font-size:28px;line-height:1;padding:4px 8px}
+.items{flex:1;overflow:auto;padding:8px 24px}
+.item{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .th{width:64px;height:64px;background:linear-gradient(160deg,#fbf7f0,#efe6d8);display:grid;place-items:center;overflow:hidden}
+.item .th svg{width:80%}.item .th img{width:100%;height:100%;object-fit:cover}
+.item b{display:block;font-weight:500;font-size:15px;line-height:1.3}
+.item small{color:var(--soft)}
+.qty{display:flex;align-items:center;border:1px solid var(--line);margin-top:6px;width:max-content}
+.qty button{border:0;background:none;width:30px;height:30px}
+.qty span{min-width:22px;text-align:center;font-size:14px}
+.rm{border:0;background:none;font-size:12px;color:var(--soft);text-decoration:underline;padding:4px}
+.dfoot{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:12px;background:var(--ivory)}
+.dfoot label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);display:grid;gap:6px}
+.dfoot input,.dfoot select,.dfoot textarea{border:1px solid var(--line);background:var(--paper);padding:10px 12px;font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.total b{font:500 28px/1 var(--serif);letter-spacing:0;text-transform:none}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--night);color:var(--ivory);padding:14px 22px;font-size:14px;z-index:50;opacity:0;transition:.3s;pointer-events:none;border-left:3px solid var(--gold)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.fab{position:fixed;right:20px;bottom:20px;z-index:35;width:58px;height:58px;border-radius:50%;background:#1f7a4a;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.fab svg{width:28px;height:28px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="topline">Oro 18k y plata 925 · <b>Garantía en cada pieza</b> · Pedidos por WhatsApp</div>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#inicio" aria-label="LUFRANEM JEWELRY, inicio">
+      <img src="logo.svg" alt="">
+      <span><b>LUFRANEM</b><small>JEWELRY</small></span>
+    </a>
+    <button class="menubtn" id="menubtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#colecciones">Colecciones</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#visitanos">Contacto</a>
+    </nav>
+    <button class="cartbtn" id="cartbtn" aria-label="Abrir bolsa de compras">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="lbl">Bolsa</span><span class="count" id="count">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Portada">
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <div class="perks">
+    <div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M9 4h14l5 7-12 17L4 11z"/><path d="M4 11h24M12 4l4 24 4-24"/></svg><div><b>Materiales certificados</b><span>Oro 18k y plata 925</span></div></div>
+    <div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/><path d="M11 16l4 4 7-8"/></svg><div><b>Garantía</b><span>Respaldamos cada pieza</span></div></div>
+    <div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 12h22v15H5zM3 8h26v4H3zM16 8v19"/><path d="M16 8c-3-5-8-4-7-1s7 1 7 1c0 0 6 2 7-1s-4-4-7 1"/></svg><div><b>Listo para regalar</b><span>Estuche y tarjeta</span></div></div>
+    <div class="perk"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 26l2-6a11 11 0 1 1 4 4z"/><path d="M12 12c0 4 4 8 8 8l2-2-3-2-1 1c-2-1-3-2-4-4l1-1-2-3z"/></svg><div><b>Atención personal</b><span>Te asesoramos por WhatsApp</span></div></div>
+  </div>
+
+  <section class="band" id="colecciones">
+    <div class="wrap center reveal">
+      <div class="eyebrow">Colecciones</div>
+      <h2>Encuentra tu pieza</h2>
+      <p class="lead" style="margin-top:16px">Desde el anillo de compromiso hasta el detalle de todos los días.</p>
+    </div>
+    <div class="wrap cols" id="cols"></div>
+  </section>
+
+  <section class="band ivory" id="catalogo">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">Catálogo</div>
+        <h2>Nuestras joyas</h2>
+        <p class="lead" style="margin-top:16px">Agrega a tu bolsa y envíanos el pedido por WhatsApp. Las piezas marcadas “a consulta” se cotizan según talla, grabado o piedra.</p>
+      </div>
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+        <div class="filters">
+          <label class="sr" style="position:absolute;left:-9999px" for="q">Buscar</label>
+          <input id="q" type="search" placeholder="Buscar joya…">
+          <label style="position:absolute;left:-9999px" for="metal">Material</label>
+          <select id="metal"><option value="">Todos los materiales</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="rosa">Oro rosa</option></select>
+          <label style="position:absolute;left:-9999px" for="orden">Ordenar</label>
+          <select id="orden"><option value="dest">Destacados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="note" id="pnote"></p>
+    </div>
+  </section>
+
+  <section class="band" id="nosotros">
+    <div class="wrap about">
+      <div class="frame reveal" id="aboutframe"><span class="mono">L</span><span class="since">LUFRANEM · JEWELRY</span></div>
+      <div class="reveal">
+        <div class="eyebrow">Nosotros</div>
+        <h2 id="ab-t"></h2>
+        <p class="sub" id="ab-s"></p>
+        <div id="ab-p"></div>
+        <div class="cta"><a class="btn line" href="#catalogo">Ver catálogo</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" style="padding-top:0;background:linear-gradient(var(--paper) 0 0) top/100% 0 no-repeat,var(--night)">
+    <div class="wrap mvv reveal" style="margin-top:0">
+      <div><h3>Misión</h3><p id="mision"></p></div>
+      <div><h3>Visión</h3><p id="vision"></p></div>
+      <div><h3>Valores</h3><ul id="valores"></ul></div>
+    </div>
+  </section>
+
+  <section class="band ivory" id="servicios">
+    <div class="wrap center reveal">
+      <div class="eyebrow">Servicios</div>
+      <h2>Te acompañamos siempre</h2>
+      <p class="lead" style="margin-top:16px">Antes, durante y después de tu compra.</p>
+    </div>
+    <div class="wrap svc" id="svc"></div>
+  </section>
+
+  <section class="band" id="tallas">
+    <div class="wrap sizes">
+      <div class="reveal">
+        <div class="eyebrow">Guía de tallas</div>
+        <h2>¿Cuál es tu talla de anillo?</h2>
+        <p class="lead" style="margin-top:16px">Mide por dentro un anillo que te quede bien, o rodea tu dedo con un hilo y mide su largo. Busca la medida en la tabla. Si dudas, te ayudamos por WhatsApp y el primer ajuste corre por nuestra cuenta.</p>
+        <div class="cta"><a class="btn wa" data-wa="Hola, necesito ayuda para saber mi talla de anillo.">Pedir ayuda con mi talla</a></div>
+      </div>
+      <table class="reveal">
+        <thead><tr><th>Talla</th><th>Diámetro</th><th>Contorno</th></tr></thead>
+        <tbody>
+          <tr><td>6</td><td>16,5 mm</td><td>51,8 mm</td></tr>
+          <tr><td>8</td><td>17,1 mm</td><td>53,8 mm</td></tr>
+          <tr><td>10</td><td>17,8 mm</td><td>55,8 mm</td></tr>
+          <tr><td>12</td><td>18,4 mm</td><td>57,8 mm</td></tr>
+          <tr><td>14</td><td>19,1 mm</td><td>59,8 mm</td></tr>
+          <tr><td>16</td><td>19,7 mm</td><td>61,8 mm</td></tr>
+          <tr><td>18</td><td>20,4 mm</td><td>63,8 mm</td></tr>
+          <tr><td>20</td><td>21,0 mm</td><td>65,8 mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band ivory" id="galeria" hidden>
+    <div class="wrap center reveal">
+      <div class="eyebrow">Galería</div>
+      <h2>Momentos que brillan</h2>
+    </div>
+    <div class="wrap gal" id="gal"></div>
+  </section>
+
+  <section class="band dark" id="visitanos">
+    <div class="wrap visit">
+      <div class="reveal">
+        <div class="eyebrow">Visítanos</div>
+        <h2 style="color:var(--ivory)">Te esperamos en nuestra joyería</h2>
+        <p class="lead" style="margin-top:18px">Ven a probarte tus piezas favoritas o escríbenos y te atendemos por WhatsApp con fotos y videos de cada joya.</p>
+        <div class="cta">
+          <a class="btn wa" data-wa="Hola LUFRANEM JEWELRY, quisiera más información.">Escribir por WhatsApp</a>
+          <a class="btn line" id="maplink" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="store reveal">
+        <h3 id="st-n"></h3>
+        <div class="status" id="st-s"></div>
+        <dl>
+          <dt>Dirección</dt><dd id="st-d"></dd>
+          <dt>Teléfono</dt><dd id="st-t"></dd>
+          <dt>Correo</dt><dd id="st-c"></dd>
+          <dt>Horario</dt><dd class="hours" id="st-h"></dd>
+        </dl>
+      </div>
+    </div>
+    <p class="wrap note" id="aviso" style="color:#8f8476;text-align:center;margin-top:50px"></p>
+  </section>
+</main>
+
+<footer>
+  <div class="fgrid">
+    <div>
+      <a class="brand" href="#inicio"><img src="logo.svg" alt=""><span><b>LUFRANEM</b><small>JEWELRY</small></span></a>
+      <p style="margin-top:18px;max-width:300px">Joyería fina en oro y plata 925. Piezas para celebrar, regalar y llevar siempre.</p>
+      <div class="social" id="social"></div>
+    </div>
+    <div><h4>Colecciones</h4><ul id="fcols"></ul></div>
+    <div><h4>Información</h4><ul>
+      <li><a href="#nosotros">Nosotros</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#tallas">Guía de tallas</a></li><li><a href="#visitanos">Contacto</a></li>
+    </ul></div>
+    <div><h4>Contacto</h4><ul id="fcontact"></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="yr"></span> LUFRANEM JEWELRY. Todos los derechos reservados.</span><span>Hecho con dedicación</span></div>
+</footer>
+
+<a class="fab" data-wa="Hola LUFRANEM JEWELRY, quisiera más información." aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Bolsa de compras" aria-hidden="true">
+  <div class="dhead"><h3>Tu bolsa</h3><button class="x" id="close" aria-label="Cerrar">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="dfoot" id="dfoot">
+    <div class="total"><span>Total</span><b id="total">0</b></div>
+    <label>Tu nombre<input id="cname" autocomplete="name"></label>
+    <label>Entrega<select id="cdel"><option>Retiro en tienda</option><option>Envío a domicilio</option></select></label>
+    <label>Notas (talla, grabado, color)<textarea id="cnote" rows="2"></textarea></label>
+    <button class="btn wa" id="send">Enviar pedido por WhatsApp</button>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(async function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S,P;
+try{
+  [S,P]=await Promise.all([fetch("content/sitio.json").then(r=>r.json()),fetch("content/productos.json").then(r=>r.json())]);
+}catch(e){document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:40px;text-align:center">No se pudo cargar el contenido. Abre la página desde un servidor web (por ejemplo GitHub Pages).</p>');return}
+const CUR=S.moneda||"Bs";
+const money=n=>CUR+" "+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const METAL={oro:["#f6e3a8","#c9a24a","#7a5a1e","Oro"],plata:["#fbfbfc","#b9bec7","#666b74","Plata 925"],rosa:["#f8d9cb","#c98c76","#86503f","Oro rosa"]};
+const waLink=t=>"https://wa.me/"+String(S.whatsapp).replace(/\D/g,"")+"?text="+encodeURIComponent(t);
+
+/* ---------- dibujos de joyas (SVG) ---------- */
+let uid=0;
+function jewel(kind,metal="oro"){
+  const m=METAL[metal]||METAL.oro,id="j"+(++uid);
+  const g=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${m[0]}"/><stop offset=".5" stop-color="${m[1]}"/><stop offset="1" stop-color="${m[2]}"/></linearGradient>
+  <linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e3eef7"/><stop offset="1" stop-color="#9fb4c6"/></linearGradient>
+  <radialGradient id="${id}p"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#f1ebe2"/><stop offset="1" stop-color="#cfc4b4"/></radialGradient></defs>`;
+  const M=`url(#${id})`,G=`url(#${id}g)`,PR=`url(#${id}p)`;
+  const gem=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-10 -4 L-5 -10 L5 -10 L10 -4 L0 10 Z" fill="${G}" stroke="#8aa0b3" stroke-width=".6"/><path d="M-10 -4 H10 M-5 -10 L-2 -4 L0 10 L2 -4 L5 -10" fill="none" stroke="#fff" stroke-width=".6" opacity=".8"/></g>`;
+  const ring=(cx,cy,r,w=9)=>`<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*.92}" fill="none" stroke="${M}" stroke-width="${w}"/><ellipse cx="${cx}" cy="${cy}" rx="${r-w/2+1}" ry="${(r-w/2+1)*.92}" fill="none" stroke="#fff" stroke-width="1" opacity=".35"/>`;
+  const chainPath=(d,w=4)=>`<path d="${d}" fill="none" stroke="${m[2]}" stroke-width="${w+1.5}" stroke-linecap="round" stroke-dasharray="1 6" opacity=".5"/><path d="${d}" fill="none" stroke="${M}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="6 3"/>`;
+  let b="";
+  switch(kind){
+    case"solitaire":case"ring":b=ring(100,122,50)+`<path d="M86 76 L100 62 L114 76" fill="none" stroke="${M}" stroke-width="5"/>`+gem(100,56,2.3);break;
+    case"band":b=ring(82,110,44,12)+ring(122,96,40,10);break;
+    case"eternity":b=ring(100,108,56,11);for(let i=0;i<14;i++){const a=i/14*Math.PI*2;b+=`<circle cx="${100+56*Math.cos(a)}" cy="${108+51.5*Math.sin(a)}" r="4.2" fill="${G}" stroke="#8aa0b3" stroke-width=".5"/>`}break;
+    case"chain":b=chainPath("M38 30 C40 140 160 140 162 30",6);break;
+    case"necklace":case"pendant":b=chainPath("M40 28 C44 110 156 110 160 28",3)+`<path d="M100 100 v6" stroke="${M}" stroke-width="3"/><path d="M100 168 C60 140 64 108 84 108 C94 108 100 118 100 118 C100 118 106 108 116 108 C136 108 140 140 100 168Z" fill="${M}"/><path d="M84 116 C76 118 74 128 80 136" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/>`;break;
+    case"initial":b=chainPath("M40 28 C44 110 156 110 160 28",3)+`<circle cx="100" cy="138" r="30" fill="${M}"/><circle cx="100" cy="138" r="24" fill="none" stroke="#fff" stroke-width="1" opacity=".5"/><text x="100" y="150" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" fill="${m[2]}">L</text>`;break;
+    case"pearls":{b=`<path d="M36 40 C40 140 160 140 164 40" fill="none" stroke="${m[1]}" stroke-width="1"/>`;for(let i=0;i<=18;i++){const t=i/18,x=(1-t)**3*36+3*(1-t)**2*t*40+3*(1-t)*t*t*160+t**3*164,y=(1-t)**3*40+3*(1-t)**2*t*140+3*(1-t)*t*t*140+t**3*40;b+=`<circle cx="${x}" cy="${y}" r="7.5" fill="${PR}" stroke="#bfb3a2" stroke-width=".6"/>`}b+=`<circle cx="100" cy="126" r="11" fill="${PR}" stroke="#bfb3a2" stroke-width=".6"/>`;break}
+    case"studs":b=`<circle cx="70" cy="100" r="26" fill="${M}"/><circle cx="130" cy="100" r="26" fill="${M}"/>`+gem(70,100,2)+gem(130,100,2);break;
+    case"hoops":b=ring(70,104,34,8)+ring(132,104,34,8)+`<rect x="64" y="64" width="12" height="6" fill="${M}"/><rect x="126" y="64" width="12" height="6" fill="${M}"/>`;break;
+    case"earrings":case"drops":b=[66,134].map(x=>`<path d="M${x} 36 c-12 0-12 18 0 18" fill="none" stroke="${M}" stroke-width="3.5"/><circle cx="${x}" cy="58" r="6" fill="${M}"/><path d="M${x} 64 v14" stroke="${M}" stroke-width="3"/><path d="M${x} 80 C${x-22} 112 ${x-18} 150 ${x} 150 C${x+18} 150 ${x+22} 112 ${x} 80Z" fill="${G}" stroke="${M}" stroke-width="4"/><path d="M${x-8} 112 C${x-10} 126 ${x-6} 136 ${x} 140" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>`).join("");break;
+    case"bangle":case"bracelet":b=`<ellipse cx="100" cy="104" rx="70" ry="46" fill="none" stroke="${m[2]}" stroke-width="18" opacity=".35" transform="translate(0 6)"/><ellipse cx="100" cy="104" rx="70" ry="46" fill="none" stroke="${M}" stroke-width="16"/><ellipse cx="100" cy="98" rx="68" ry="42" fill="none" stroke="#fff" stroke-width="1.5" opacity=".45"/>`;break;
+    case"tennis":b=`<ellipse cx="100" cy="104" rx="70" ry="46" fill="none" stroke="${M}" stroke-width="12"/>`;for(let i=0;i<20;i++){const a=i/20*Math.PI*2;b+=`<circle cx="${100+70*Math.cos(a)}" cy="${104+46*Math.sin(a)}" r="5" fill="${G}" stroke="#8aa0b3" stroke-width=".5"/>`}break;
+    case"charms":b=chainPath("M32 90 C32 40 168 40 168 90 C168 140 32 140 32 90Z",4)+`<path d="M70 128 v10" stroke="${M}" stroke-width="2"/><path d="M70 160 C56 150 58 138 64 138 C68 138 70 142 70 142 C70 142 72 138 76 138 C82 138 84 150 70 160Z" fill="${M}"/><path d="M100 134 v8" stroke="${M}" stroke-width="2"/><path d="M100 142 l5 10 11 1-8 7 3 11-11-6-11 6 3-11-8-7 11-1z" fill="${M}"/><path d="M130 128 v10" stroke="${M}" stroke-width="2"/><circle cx="130" cy="148" r="10" fill="${G}" stroke="${M}" stroke-width="3"/>`;break;
+    case"watch":b=`<rect x="80" y="14" width="40" height="56" rx="6" fill="${M}" opacity=".85"/><rect x="80" y="130" width="40" height="56" rx="6" fill="${M}" opacity=".85"/>`;for(let y=20;y<66;y+=8)b+=`<path d="M82 ${y}h36M82 ${y+116}h36" stroke="${m[2]}" stroke-width="1" opacity=".5"/>`;b+=`<circle cx="100" cy="100" r="44" fill="${M}"/><circle cx="100" cy="100" r="36" fill="#fbf8f2" stroke="${m[2]}" stroke-width="1"/><rect x="142" y="94" width="8" height="12" rx="2" fill="${M}"/>`;for(let i=0;i<12;i++){const a=i/12*Math.PI*2;b+=`<line x1="${100+30*Math.cos(a)}" y1="${100+30*Math.sin(a)}" x2="${100+33*Math.cos(a)}" y2="${100+33*Math.sin(a)}" stroke="${m[2]}" stroke-width="${i%3?1:2}"/>`}b+=`<path d="M100 100 L100 76 M100 100 L116 108" stroke="#1d1814" stroke-width="2.2" stroke-linecap="round"/><circle cx="100" cy="100" r="2.5" fill="${m[1]}"/>`;break;
+    default:b=ring(100,110,50);
+  }
+  return `<svg viewBox="0 0 200 200" aria-hidden="true">${g}${b}</svg>`;
+}
+
+/* ---------- portada ---------- */
+const hero=$("#inicio"),dots=$("#dots");
+const go=(d,c)=>{if(d==="WhatsApp")return waLink("Hola LUFRANEM JEWELRY, quisiera más información.");if(d==="Productos"){return"#catalogo"}return"#"+({Contacto:"visitanos",Servicios:"servicios",Galería:"galeria",Colecciones:"colecciones"}[d]||"catalogo")};
+const heroArt=["solitaire","pendant","drops","bangle","watch"];
+S.portada.forEach((s,i)=>{
+  const el=document.createElement("div");el.className="slide"+(i?"":" on");el.setAttribute("aria-roledescription","diapositiva");
+  const t=esc(s.titulo).replace(/(\S+)$/,"<em>$1</em>");
+  const href=go(s.destino,s.categoria),ext=s.destino==="WhatsApp";
+  el.innerHTML=(s.foto?`<div class="bg" style="background-image:url('${esc(s.foto)}')"></div>`:"")+
+  `<div>${s.eyebrow?`<div class="eyebrow">${esc(s.eyebrow)}</div>`:""}${i?`<h2 style="font-size:clamp(44px,6.6vw,88px);color:var(--ivory);font-weight:400">${t}</h2>`:`<h1>${t}</h1>`}<p>${esc(s.texto)}</p>
+  <div class="cta"><a class="btn ${ext?"wa":""}" href="${href}" ${ext?'target="_blank" rel="noopener"':""} data-cat="${esc(s.categoria||"")}">${esc(s.boton)}</a>${i===0?'<a class="btn line" href="#visitanos">Visítanos</a>':""}</div></div>`+
+  (s.foto?"":`<div class="art">${jewel(heroArt[i%heroArt.length],["oro","oro","rosa"][i%3])}
+   <svg class="sparkle" style="top:8%;left:16%;width:22px;height:22px;animation-delay:.4s" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="currentColor"/></svg>
+   <svg class="sparkle" style="bottom:16%;right:8%;width:16px;height:16px;animation-delay:1.6s" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="currentColor"/></svg></div>`);
+  hero.insertBefore(el,dots);
+  const d=document.createElement("button");d.setAttribute("aria-label","Ir a la diapositiva "+(i+1));d.setAttribute("aria-current",i?"false":"true");d.onclick=()=>show(i,true);dots.appendChild(d);
+});
+let cur=0,timer;const slides=[...hero.querySelectorAll(".slide")];
+function show(i,user){slides[cur].classList.remove("on");dots.children[cur].setAttribute("aria-current","false");cur=(i+slides.length)%slides.length;slides[cur].classList.add("on");dots.children[cur].setAttribute("aria-current","true");if(user){clearInterval(timer);auto()}}
+function auto(){if(slides.length>1&&!matchMedia("(prefers-reduced-motion:reduce)").matches)timer=setInterval(()=>show(cur+1),6500)}
+auto();
+hero.addEventListener("mouseenter",()=>clearInterval(timer));hero.addEventListener("mouseleave",()=>{clearInterval(timer);auto()});
+
+/* ---------- colecciones ---------- */
+const metals=["oro","plata","oro","rosa","oro"];
+$("#cols").innerHTML=S.colecciones.map((c,i)=>`<button class="col reveal" data-cat="${esc(c.nombre)}"><div class="tile">${c.foto?`<img src="${esc(c.foto)}" alt="" loading="lazy">`:jewel(c.dibujo,metals[i%5])}</div><h3>${esc(c.nombre)}</h3><span>${esc(c.texto)}</span><br><span class="more">Ver piezas</span></button>`).join("");
+$("#fcols").innerHTML=S.colecciones.map(c=>`<li><a href="#catalogo" data-cat="${esc(c.nombre)}">${esc(c.nombre)}</a></li>`).join("");
+
+/* ---------- catálogo ---------- */
+const prods=P.productos.filter(p=>p.visible!==false).map((p,i)=>({...p,id:i}));
+const cats=["Todos",...new Set(prods.map(p=>p.categoria))];
+let fcat="Todos";
+$("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==="Todos"}" data-chip="${esc(c)}">${esc(c)}</button>`).join("");
+$("#pnote").textContent=P.nota||"";
+const pic=p=>p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">`:jewel(p.dibujo,p.metal);
+function render(){
+  const q=$("#q").value.trim().toLowerCase(),mt=$("#metal").value,o=$("#orden").value;
+  let list=prods.filter(p=>(fcat==="Todos"||p.categoria===fcat)&&(!mt||p.metal===mt)&&(!q||(p.nombre+" "+p.descripcion+" "+p.categoria).toLowerCase().includes(q)));
+  if(o==="asc")list.sort((a,b)=>a.precio-b.precio);else if(o==="desc")list.sort((a,b)=>b.precio-a.precio);else list.sort((a,b)=>(b.destacado?1:0)-(a.destacado?1:0));
+  $("#grid").innerHTML=list.length?list.map(p=>{const online=p.venta_en_linea&&p.precio>0;return`<article class="card"><div class="pic">${pic(p)}${p.destacado?'<span class="tag">Destacado</span>':""}</div>
+  <div class="metal">${esc((METAL[p.metal]||METAL.oro)[3])} · ${esc(p.categoria)}</div><h3>${esc(p.nombre)}</h3><p>${esc(p.descripcion)}</p>
+  <div class="row">${online?`<span class="price">${money(p.precio)}</span><button class="btn sm" data-add="${p.id}">Agregar</button>`:`<span class="price">${p.precio>0?`<small>desde</small> ${money(p.precio)}`:"<small>Precio a consulta</small>"}</span><a class="btn sm line" target="_blank" rel="noopener" href="${waLink("Hola, quisiera cotizar: "+p.nombre)}">Consultar</a>`}</div></article>`}).join(""):`<p class="empty">No encontramos joyas con esos filtros.</p>`;
+}
+function setCat(c){fcat=cats.includes(c)?c:"Todos";document.querySelectorAll("[data-chip]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.chip===fcat));render()}
+document.addEventListener("click",e=>{
+  const ch=e.target.closest("[data-chip]");if(ch)return setCat(ch.dataset.chip);
+  const c=e.target.closest("[data-cat]");if(c&&c.dataset.cat&&(c.classList.contains("col")||c.getAttribute("href")==="#catalogo")){setCat(c.dataset.cat);if(c.classList.contains("col"))$("#catalogo").scrollIntoView();}
+  const a=e.target.closest("[data-add]");if(a)add(+a.dataset.add);
+});
+["#q","#metal","#orden"].forEach(s=>$(s).addEventListener("input",render));
+render();
+
+/* ---------- nosotros, valores, servicios ---------- */
+const N=S.nosotros;$("#ab-t").textContent=N.titulo;$("#ab-s").textContent=N.subtitulo;$("#ab-p").innerHTML=N.parrafos.map(p=>`<p>${esc(p)}</p>`).join("");
+if(N.foto)$("#aboutframe").innerHTML=`<img src="${esc(N.foto)}" alt="Nuestra joyería">`;
+$("#mision").textContent=S.mision;$("#vision").textContent=S.vision;
+$("#valores").innerHTML=S.valores.map(v=>`<li><b>${esc(v.nombre)}</b><span>${esc(v.texto)}</span></li>`).join("");
+$("#svc").innerHTML=S.servicios.map((s,i)=>`<div class="reveal"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${esc(s.titulo)}</h3><p>${esc(s.texto)}</p></div>`).join("");
+if(S.galeria&&S.galeria.length){$("#galeria").hidden=false;$("#gal").innerHTML=S.galeria.map(g=>`<figure><img src="${esc(g.foto)}" alt="${esc(g.titulo)}" loading="lazy">${g.titulo?`<figcaption>${esc(g.titulo)}</figcaption>`:""}</figure>`).join("");}
+
+/* ---------- tienda y horario ---------- */
+const T=S.tienda;
+$("#st-n").textContent=T.nombre;$("#st-d").textContent=T.direccion;
+$("#st-t").innerHTML=`<a href="tel:${esc(T.telefono.replace(/[^\d+]/g,""))}">${esc(T.telefono)}</a>`;
+$("#st-c").innerHTML=S.correo?`<a href="mailto:${esc(S.correo)}">${esc(S.correo)}</a>`:"—";
+$("#st-h").innerHTML=T.horario.map(h=>`<div><span>${esc(h.dias)}</span><span>${esc(h.abre)} – ${esc(h.cierra)}</span></div>`).join("")+`<div><span>Otros días</span><span>Cerrado</span></div>`;
+$("#maplink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(T.busqueda_mapa||T.direccion);
+const DAYS={"Lunes a viernes":[1,2,3,4,5],"Lunes a sábado":[1,2,3,4,5,6],"Sábado":[6],"Domingo":[0],"Lunes a domingo":[0,1,2,3,4,5,6]};
+function status(){const n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),mm=s=>{const[a,b]=s.split(":");return+a*60+ +b};
+  const open=T.horario.some(h=>(DAYS[h.dias]||[]).includes(d)&&m>=mm(h.abre)&&m<mm(h.cierra));const el=$("#st-s");el.className="status "+(open?"open":"closed");el.textContent=open?"Abierto ahora":"Cerrado ahora";}
+status();setInterval(status,60000);
+$("#aviso").textContent=S.aviso||"";
+
+/* ---------- pie ---------- */
+const ic={instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>',facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg>',tiktok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.4 2 4 4.5 4.2v3.4c-1.6 0-3.1-.5-4.5-1.4V16a6 6 0 1 1-6-6v3.4a2.6 2.6 0 1 0 2.6 2.6V3z"/></svg>'};
+$("#social").innerHTML=["instagram","facebook","tiktok"].filter(k=>S[k]).map(k=>`<a href="${esc(S[k])}" target="_blank" rel="noopener" aria-label="${k}">${ic[k]}</a>`).join("");
+$("#fcontact").innerHTML=`<li><a data-wa="Hola LUFRANEM JEWELRY">WhatsApp ${esc(S.whatsapp_visible)}</a></li>`+(S.correo?`<li><a href="mailto:${esc(S.correo)}">${esc(S.correo)}</a></li>`:"")+`<li>${esc(T.direccion)}</li>`;
+$("#yr").textContent=new Date().getFullYear();
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+
+/* ---------- bolsa de compras ---------- */
+let cart={};try{cart=JSON.parse(localStorage.getItem("lufranem-cart")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("lufranem-cart",JSON.stringify(cart))}catch(e){}};
+const byId=id=>prods.find(p=>p.id==id);
+Object.keys(cart).forEach(k=>{if(!byId(k))delete cart[k]});
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2200)}
+function add(id){cart[id]=(cart[id]||0)+1;save();drawCart();toast("“"+byId(id).nombre+"” se agregó a tu bolsa")}
+function drawCart(){
+  const ids=Object.keys(cart),n=ids.reduce((s,k)=>s+cart[k],0),tot=ids.reduce((s,k)=>s+cart[k]*byId(k).precio,0);
+  $("#count").textContent=n;$("#total").textContent=money(tot);$("#dfoot").style.display=n?"grid":"none";
+  $("#items").innerHTML=n?ids.map(k=>{const p=byId(k);return`<div class="item"><div class="th">${pic(p)}</div><div><b>${esc(p.nombre)}</b><small>${money(p.precio)}</small><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Quitar uno">−</button><span>${cart[k]}</span><button data-q="${k}" data-d="1" aria-label="Agregar uno">+</button></div></div><button class="rm" data-rm="${k}">Quitar</button></div>`}).join(""):`<div class="empty"><p>Tu bolsa está vacía.</p><a class="btn line sm" href="#catalogo" id="gocat">Ver catálogo</a></div>`;
+}
+$("#items").addEventListener("click",e=>{const q=e.target.closest("[data-q]"),r=e.target.closest("[data-rm]");
+  if(q){const k=q.dataset.q;cart[k]+=+q.dataset.d;if(cart[k]<=0)delete cart[k]}if(r)delete cart[r.dataset.rm];if(e.target.id==="gocat")openCart(false);save();drawCart()});
+function openCart(o){$("#drawer").classList.toggle("on",o);$("#scrim").classList.toggle("on",o);$("#drawer").setAttribute("aria-hidden",!o);if(o)$("#close").focus()}
+$("#cartbtn").onclick=()=>openCart(true);$("#close").onclick=$("#scrim").onclick=()=>openCart(false);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")openCart(false)});
+$("#send").onclick=()=>{
+  const ids=Object.keys(cart);if(!ids.length)return;
+  const lines=ids.map(k=>{const p=byId(k);return`• ${cart[k]} x ${p.nombre} (${(METAL[p.metal]||METAL.oro)[3]}) — ${money(p.precio*cart[k])}`});
+  const tot=ids.reduce((s,k)=>s+cart[k]*byId(k).precio,0);
+  const nm=$("#cname").value.trim(),nt=$("#cnote").value.trim();
+  const msg=`Hola LUFRANEM JEWELRY, quiero hacer este pedido:\n\n${lines.join("\n")}\n\nTotal: ${money(tot)}\nEntrega: ${$("#cdel").value}`+(nm?`\nNombre: ${nm}`:"")+(nt?`\nNotas: ${nt}`:"");
+  window.open(waLink(msg),"_blank","noopener");
+};
+drawCart();
+
+/* ---------- menú y animaciones ---------- */
+const nav=$("#nav"),mb=$("#menubtn");
+mb.onclick=()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+nav.addEventListener("click",e=>{if(e.target.tagName==="A"){nav.classList.remove("open");mb.setAttribute("aria-expanded",false)}});
+const links=[...nav.querySelectorAll("a")];
+const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute("href"));if(s)so.observe(s)});
+const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");ro.unobserve(en.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>ro.observe(el));
+})();
+</script>
+</body>
+</html>
