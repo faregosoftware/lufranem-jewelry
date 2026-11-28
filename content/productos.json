@@ -127,10 +127,10 @@
       "precio": 0,
       "venta_en_linea": false,
       "metal": "plata",
-      "descripcion": "Deportivos y de vestir, con correa de silicona o acero. Consulta modelos disponibles.",
-      "foto": "videos/video-3.jpg",
+      "descripcion": "Deportivos, de vestir y cronógrafos, en acero plateado, dorado y combinado, con correa de silicona, cuero o metal. Consulta modelos disponibles.",
+      "foto": "fotos/relojes-exhibidor.jpg",
       "dibujo": "watch",
-      "destacado": false,
+      "destacado": true,
       "visible": true
     },
     {
