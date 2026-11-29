@@ -118,6 +118,10 @@ content:
       - name: whatsapp_visible
         label: WhatsApp como se muestra en la web
         type: string
+      - name: zona_horaria
+        label: Zona horaria de la tienda
+        description: Se usa para el aviso "Abierto/Cerrado ahora". Para República Dominicana deja America/Santo_Domingo.
+        type: string
       - name: moneda
         label: Moneda (como se muestra antes del precio)
         description: Ejemplo RD$

@@ -20,16 +20,25 @@ Sitio web de la joyería LUFRANEM JEWELRY: presentación de la marca, catálogo 
 El carrito de compras arma el mensaje con las joyas, cantidades, total, nombre, entrega y notas (talla, grabado) y lo abre en WhatsApp.
 
 ## Cómo editar el contenido (panel Pages CMS)
-Todo el contenido vive en dos archivos:
-- `content/sitio.json`: WhatsApp, moneda, redes, portada, colecciones, historia, misión, visión, valores, servicios, galería y tienda.
-- `content/productos.json`: joyas (nombre, categoría, material, precio, venta en línea, foto o dibujo, destacado, visible).
+Todo el contenido se edita desde un panel con formularios, sin tocar código:
+- **Joyas (catálogo)** → `content/productos.json`: nombre, categoría, material, precio, venta en línea, descripción, foto, destacado y "Mostrar en la web".
+- **Textos, fotos y contacto** → `content/sitio.json`: WhatsApp, moneda, correo, redes, zona horaria, portada, colecciones, historia, misión, visión, valores, servicios, galería, videos y tienda (dirección, coordenadas del mapa, teléfono y horario).
 
+**Entrar al panel**
 1. Abre https://app.pagescms.org e inicia sesión con la cuenta de GitHub **faregosoftware**.
-2. Elige el repositorio **lufranem-jewelry**.
-3. Verás **Joyas (catálogo)** y **Textos, fotos y contacto**.
-4. Edita, sube fotos y pulsa **Save**. La web se actualiza en 1–2 minutos.
+2. La primera vez, autoriza a Pages CMS y dale acceso al repositorio **lufranem-jewelry**.
+3. Elige el repositorio **lufranem-jewelry** (rama `main`).
+4. Verás **Joyas (catálogo)** y **Textos, fotos y contacto**. Edita, sube fotos y pulsa **Save**. La web se actualiza en 1–2 minutos.
 
-Las fotos se guardan en `fotos/` y los videos en `videos/`. Logos: `logo.png` (completo), `logo-diamante.png`, `logo-lj.png`, `logo-texto.png`. Para el catálogo funcionan mejor fotos cuadradas con fondo claro.
+**Agregar una joya:** Joyas (catálogo) → Lista de joyas → Add → nombre, categoría, material, precio. Activa "Se vende en línea" para que tenga botón **Agregar**; apagado muestra **Consultar** por WhatsApp. Sube la foto y activa "Mostrar en la web" → Save.
+
+**Ocultar sin borrar:** apaga "Mostrar en la web" en la joya.
+
+**Cambiar la portada:** Textos, fotos y contacto → Portada. Cada elemento es una diapositiva (foto, títulos, botón y a qué categoría lleva).
+
+**Invitar a otra persona** (por ejemplo, una empleada): en el panel, Settings → Collaborators → invitar por correo. No necesita cuenta de GitHub.
+
+Fotos en `fotos/` (mejor JPG de menos de 1 MB) y videos en `videos/` (MP4 de menos de 10 MB). Logos: `logo.png`, `logo-diamante.png`, `logo-lj.png`, `logo-texto.png`.
 
 ## Publicar con GitHub Pages
 Settings → Pages → Branch: `main` / root. El sitio queda en `https://faregosoftware.github.io/lufranem-jewelry/`.
