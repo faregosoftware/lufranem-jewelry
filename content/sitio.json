@@ -8,7 +8,11 @@
   "tiktok": "",
   "portada": [
     {
-      "foto": "fotos/portada-cadena-cubana.jpg",
+      "fotos": [
+        "fotos/portada-cadena-cubana.jpg",
+        "fotos/juego-esferas-eslabones-plata.jpg",
+        "fotos/juego-espiga-plata.jpg"
+      ],
       "eyebrow": "Joyería en plata 925",
       "titulo": "Piezas que cuentan tu historia",
       "texto": "Cadenas, medallas, dijes, anillos y juegos con circonias, elegidos uno a uno para acompañarte toda la vida.",
@@ -17,7 +21,11 @@
       "categoria": "Todos"
     },
     {
-      "foto": "fotos/reloj-cronografo-negro-plateado.jpg",
+      "fotos": [
+        "fotos/reloj-cronografo-negro-plateado.jpg",
+        "fotos/reloj-cronografo-dorado-oro-rosa.jpg",
+        "fotos/relojes-exhibidor.jpg"
+      ],
       "eyebrow": "Relojes",
       "titulo": "El tiempo con estilo",
       "texto": "Cronógrafos, deportivos y clásicos de dama y caballero, en acero plateado, dorado y combinado.",
@@ -26,7 +34,11 @@
       "categoria": "Relojes"
     },
     {
-      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg",
+      "fotos": [
+        "fotos/perfume-jpg-le-beau-le-parfum.jpg",
+        "fotos/perfume-paco-rabanne-1-million.jpg",
+        "fotos/perfume-hugo-boss-hugo.jpg"
+      ],
       "eyebrow": "Fragancias originales",
       "titulo": "Perfumes que dejan huella",
       "texto": "Jean Paul Gaultier, Paco Rabanne, Hugo Boss y más. Fragancias originales para regalar o darte un gusto.",

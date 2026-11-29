@@ -140,17 +140,20 @@ content:
         type: string
 
       - name: portada
-        label: Portada (diapositivas que cambian solas)
+        label: Portada (diapositivas que cambian solas, cada una con hasta 3 fotos)
         type: object
         list:
           collapsible:
             collapsed: true
             summary: "{titulo}"
         fields:
-          - name: foto
-            label: Foto de fondo (opcional, horizontal, 1600 px o más)
-            description: Sin foto se muestra un dibujo de joya sobre fondo negro.
+          - name: fotos
+            label: Fotos (de 1 a 3; si pones varias, cambian solas)
+            description: Mejor fotos verticales (3:4) con fondo oscuro. Sin fotos se muestra un dibujo de joya.
             type: image
+            options:
+              multiple:
+                max: 3
           - name: eyebrow
             label: Texto pequeño arriba del título
             type: string
