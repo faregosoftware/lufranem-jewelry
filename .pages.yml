@@ -330,6 +330,9 @@ content:
               - name: cierra
                 label: Cierra (24 h, ej. 19:00)
                 type: string
+      - name: pagos
+        label: Formas de pago (se muestra debajo del horario; vacío para quitarlo)
+        type: string
       - name: aviso
         label: Aviso pequeño en contacto (vacío para quitarlo)
         type: string

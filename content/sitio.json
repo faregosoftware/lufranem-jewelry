@@ -246,5 +246,6 @@
       "titulo": "Perfumes"
     }
   ],
-  "zona_horaria": "America/Santo_Domingo"
+  "zona_horaria": "America/Santo_Domingo",
+  "pagos": "Aceptamos pagos con tarjetas de crédito y transferencias."
 }
