@@ -37,7 +37,7 @@ content:
             label: Categoría
             type: select
             options:
-              values: [Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
+              values: [Anillos, Juegos, Dijes y medallas, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
           - name: metal
             label: Material
             type: select
@@ -168,7 +168,7 @@ content:
             label: Categoría a mostrar (si lleva a Productos)
             type: select
             options:
-              values: [Todos, Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
+              values: [Todos, Anillos, Juegos, Dijes y medallas, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
 
       - name: colecciones
         label: Colecciones (recuadros de categorías)
@@ -182,7 +182,7 @@ content:
             label: Categoría
             type: select
             options:
-              values: [Anillos, Juegos, Dijes y cruces, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
+              values: [Anillos, Juegos, Dijes y medallas, Personalizados, Cadenas, Collares, Aretes, Pulseras, Relojes, Perfumes, Otros]
           - name: texto
             label: Texto corto
             type: string

@@ -98,8 +98,20 @@
       "visible": false
     },
     {
+      "nombre": "Dijes y medallas en plata 925",
+      "categoria": "Dijes y medallas",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Medallas de santos y vírgenes, dijes de ángeles, letras, nombres y números, figuras y más. Pregunta por el modelo que buscas o encarga el tuyo personalizado.",
+      "foto": "fotos/dijes-medallas-plata.jpg",
+      "dibujo": "initial",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Cruz con circonias y cadena",
-      "categoria": "Dijes y cruces",
+      "categoria": "Dijes y medallas",
       "precio": 3200,
       "venta_en_linea": true,
       "metal": "plata",
@@ -107,11 +119,11 @@
       "foto": "fotos/cruz-circonias.jpg",
       "dibujo": "pendant",
       "destacado": true,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cadena barbada con cruz",
-      "categoria": "Dijes y cruces",
+      "categoria": "Dijes y medallas",
       "precio": 2900,
       "venta_en_linea": true,
       "metal": "plata",
@@ -119,11 +131,11 @@
       "foto": "fotos/cadena-cruz.jpg",
       "dibujo": "chain",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Medalla redonda con circonias",
-      "categoria": "Dijes y cruces",
+      "categoria": "Dijes y medallas",
       "precio": 2700,
       "venta_en_linea": true,
       "metal": "plata",
@@ -131,7 +143,7 @@
       "foto": "fotos/medalla-circonias.jpg",
       "dibujo": "initial",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cadenas de plata 925",

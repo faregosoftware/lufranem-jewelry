@@ -11,7 +11,7 @@
       "foto": "fotos/portada-cadena-cubana.jpg",
       "eyebrow": "Joyería en plata 925",
       "titulo": "Piezas que cuentan tu historia",
-      "texto": "Cadenas, cruces, medallas, anillos y juegos con circonias, elegidos uno a uno para acompañarte toda la vida.",
+      "texto": "Cadenas, medallas, dijes, anillos y juegos con circonias, elegidos uno a uno para acompañarte toda la vida.",
       "boton": "Ver catálogo",
       "destino": "Productos",
       "categoria": "Todos"
@@ -49,10 +49,10 @@
       "foto": "fotos/juego-esferas-eslabones-plata.jpg"
     },
     {
-      "nombre": "Dijes y cruces",
-      "texto": "Cruces, medallas y dijes",
+      "nombre": "Dijes y medallas",
+      "texto": "Medallas, dijes, letras y nombres",
       "dibujo": "necklace",
-      "foto": "fotos/medalla-circonias-2.jpg"
+      "foto": "fotos/dijes-medallas-plata.jpg"
     },
     {
       "nombre": "Cadenas",
@@ -79,7 +79,7 @@
     "foto": "fotos/historia-cruz-lj.jpg",
     "parrafos": [
       "LUFRANEM JEWELRY nace del gusto por las piezas bien hechas: joyas que se regalan con emoción y se llevan con orgullo durante años.",
-      "Trabajamos principalmente plata 925, con cadenas, cruces, medallas, anillos y juegos con circonias, además de relojes. Te acompañamos antes y después de la compra con ajuste de talla, grabado, limpieza y garantía."
+      "Trabajamos principalmente plata 925, con cadenas, medallas, dijes, anillos y juegos con circonias, además de relojes. Te acompañamos antes y después de la compra con ajuste de talla, grabado, limpieza y garantía."
     ]
   },
   "mision": "Ofrecer joyas de calidad y diseño, con atención cercana y honesta, para que cada cliente encuentre la pieza perfecta para su momento.",
