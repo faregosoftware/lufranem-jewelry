@@ -156,6 +156,8 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .card{display:flex;flex-direction:column}
 .card .pic{aspect-ratio:4/5;background:linear-gradient(160deg,#fbf7f0,#efe6d8);display:grid;place-items:center;position:relative;overflow:hidden}
 .card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card .pic img.wide{object-fit:contain;background:#0d0b0a}
+.item .th img.wide{object-fit:contain;background:#0d0b0a}
 .card .pic svg{width:66%;transition:transform .6s}
 .card:hover .pic svg,.card:hover .pic img{transform:scale(1.06)}
 .tag{position:absolute;top:12px;left:12px;background:var(--night);color:var(--gold2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px}
@@ -568,7 +570,7 @@ const cats=["Todos",...new Set(prods.map(p=>p.categoria))];
 let fcat="Todos";
 $("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==="Todos"}" data-chip="${esc(c)}">${esc(c)}</button>`).join("");
 $("#pnote").textContent=P.nota||"";
-const pic=p=>p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy">`:jewel(p.dibujo,p.metal);
+const pic=p=>p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy" onload="if(this.naturalWidth>this.naturalHeight*1.1)this.classList.add('wide')">`:jewel(p.dibujo,p.metal);
 function render(){
   const q=$("#q").value.trim().toLowerCase(),mt=$("#metal").value,o=$("#orden").value;
   let list=prods.filter(p=>(fcat==="Todos"||p.categoria===fcat)&&(!mt||p.metal===mt)&&(!q||(p.nombre+" "+p.descripcion+" "+p.categoria).toLowerCase().includes(q)));

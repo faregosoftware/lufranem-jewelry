@@ -26,6 +26,42 @@
       "visible": true
     },
     {
+      "nombre": "Juego collar y pulsera tejido espiga",
+      "categoria": "Juegos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Collar y pulsera a juego en plata 925, tejido espiga de eslabón grueso.",
+      "foto": "fotos/juego-espiga-plata.jpg",
+      "dibujo": "chain",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Juego collar y pulsera de esferas",
+      "categoria": "Juegos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Collar y pulsera a juego en plata 925, con esferas pulidas y eslabones ovalados calados.",
+      "foto": "fotos/juego-esferas-eslabones-plata.jpg",
+      "dibujo": "pearls",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Colección dorada: collar, anillos y dijes",
+      "categoria": "Juegos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Collar con dije de libélula, anillo corazón, anillos solitario y dijes de letra y cruz con circonias. Combínalos a tu gusto.",
+      "foto": "fotos/juego-oro-libelula-anillos-dijes.jpg",
+      "dibujo": "pendant",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Juego corazón azul",
       "categoria": "Juegos",
       "precio": 3500,
@@ -35,7 +71,7 @@
       "foto": "fotos/juego-corazon-azul.jpg",
       "dibujo": "pendant",
       "destacado": true,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Juego corazón rojo",
@@ -47,7 +83,7 @@
       "foto": "fotos/juego-corazon-rojo.jpg",
       "dibujo": "pendant",
       "destacado": true,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Juego collar y pulsera de corazones",
@@ -59,7 +95,7 @@
       "foto": "fotos/juego-corazones-circonias.jpg",
       "dibujo": "tennis",
       "destacado": true,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cruz con circonias y cadena",
@@ -107,6 +143,18 @@
       "foto": "fotos/cadenas-plata.jpg",
       "dibujo": "chain",
       "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Pulseras de dijes",
+      "categoria": "Pulseras",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Pulseras de plata con cierre de dije: corazón, mariposa, lazo y más. Agrégales los dijes que quieras.",
+      "foto": "fotos/pulseras-dijes-plata.jpg",
+      "dibujo": "charms",
+      "destacado": true,
       "visible": true
     },
     {
