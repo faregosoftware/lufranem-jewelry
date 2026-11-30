@@ -242,6 +242,18 @@
       "visible": true
     },
     {
+      "nombre": "Juegos de collar y aretes en acero inoxidable",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Collar y aretes a juego en acero inoxidable dorado: girasol, mariposa, delfín, flores, tulipán y más. Resistentes, fáciles de cuidar e ideales para regalar.",
+      "foto": "fotos/acero-inoxidable-juegos.jpg",
+      "dibujo": "pendant",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Relojes de dama clásicos",
       "categoria": "Relojes",
       "precio": 0,
