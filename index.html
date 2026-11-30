@@ -366,7 +366,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
           <label class="sr" style="position:absolute;left:-9999px" for="q">Buscar</label>
           <input id="q" type="search" placeholder="Buscar joya…">
           <label style="position:absolute;left:-9999px" for="metal">Material</label>
-          <select id="metal"><option value="">Todos los materiales</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="rosa">Oro rosa</option></select>
+          <select id="metal"><option value="">Todos los materiales</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="rosa">Oro rosa</option><option value="acero">Acero inoxidable</option><option value="cuero">Cuero y acero</option></select>
           <label style="position:absolute;left:-9999px" for="orden">Ordenar</label>
           <select id="orden"><option value="dest">Destacados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select>
         </div>
@@ -526,7 +526,7 @@ try{
 }catch(e){document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:40px;text-align:center">No se pudo cargar el contenido. Abre la página desde un servidor web (por ejemplo GitHub Pages).</p>');return}
 const CUR=S.moneda||"RD$";
 const money=n=>CUR+" "+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",");
-const METAL={oro:["#f6e3a8","#c9a24a","#7a5a1e","Oro"],plata:["#fbfbfc","#b9bec7","#666b74","Plata 925"],rosa:["#f8d9cb","#c98c76","#86503f","Oro rosa"]};
+const METAL={oro:["#f6e3a8","#c9a24a","#7a5a1e","Oro"],plata:["#fbfbfc","#b9bec7","#666b74","Plata 925"],rosa:["#f8d9cb","#c98c76","#86503f","Oro rosa"],acero:["#f4f5f7","#a9aeb6","#5c6068","Acero inoxidable"],cuero:["#d9c3a5","#8a5a35","#4a2f1a","Cuero y acero"]};
 const waLink=t=>"https://wa.me/"+String(S.whatsapp).replace(/\D/g,"")+"?text="+encodeURIComponent(t);
 
 /* ---------- dibujos de joyas (SVG) ---------- */

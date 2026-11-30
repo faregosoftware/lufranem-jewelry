@@ -230,6 +230,18 @@
       "visible": true
     },
     {
+      "nombre": "Pulseras de caballero en cuero y acero",
+      "categoria": "Pulseras",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "cuero",
+      "descripcion": "Esclava de acero con placa para grabar, pulseras de cuero trenzado negro y café, y modelos estampados. Cierre de acero.",
+      "foto": "fotos/pulseras-caballero-cuero-acero.jpg",
+      "dibujo": "bracelet",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Pulseras de dijes",
       "categoria": "Pulseras",
       "precio": 0,

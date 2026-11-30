@@ -49,6 +49,10 @@ content:
                   label: Plata 925
                 - name: rosa
                   label: Oro rosa
+                - name: acero
+                  label: Acero inoxidable
+                - name: cuero
+                  label: Cuero y acero
           - name: precio
             label: Precio
             description: Si es 0, se muestra "Precio a consulta".
