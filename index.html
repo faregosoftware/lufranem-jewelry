@@ -345,7 +345,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
       <div class="reveal">
         <div class="eyebrow">Catálogo</div>
         <h2>Nuestras joyas</h2>
-        <p class="lead" style="margin-top:16px">Agrega a tus compras y envíanos el pedido por WhatsApp. Las piezas marcadas “a consulta” se cotizan según talla, grabado o piedra.</p>
+        <p class="lead" id="catlead" style="margin-top:16px">Agrega a tus compras y envíanos el pedido por WhatsApp. Las piezas marcadas “a consulta” se cotizan según talla, grabado o piedra.</p>
       </div>
       <div class="tools">
         <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
@@ -584,6 +584,7 @@ const cats=["Todos",...new Set(prods.map(p=>p.categoria))];
 let fcat="Todos";
 $("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==="Todos"}" data-chip="${esc(c)}">${esc(c)}</button>`).join("");
 $("#pnote").textContent=P.nota||"";
+if(!prods.some(p=>p.venta_en_linea&&p.precio>0)){$("#cartbtn").style.display="none";$("#catlead").textContent="Toca “Consultar” en la pieza que te guste y te enviamos precio, fotos y disponibilidad por WhatsApp.";}
 const pic=p=>p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.nombre)}" loading="lazy" onload="if(this.naturalWidth>this.naturalHeight*1.1)this.classList.add('wide')">`:jewel(p.dibujo,p.metal);
 function render(){
   const q=$("#q").value.trim().toLowerCase(),mt=$("#metal").value,o=$("#orden").value;
