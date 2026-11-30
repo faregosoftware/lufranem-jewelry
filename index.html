@@ -216,7 +216,20 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .vids{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,260px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:14px;scrollbar-color:var(--gold) transparent}
 .vids figure{margin:0;scroll-snap-align:start}
 .vids .v{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;border:1px solid var(--lined)}
-.vids video{width:100%;height:100%;object-fit:cover;display:block}
+.vids .v img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.vids figure:hover .v img{transform:scale(1.04)}
+.vbox{position:fixed;inset:0;z-index:60;background:rgba(8,6,5,.92);display:grid;place-items:center;padding:56px 70px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.vbox.on{opacity:1;visibility:visible}
+.vbox .vin{display:flex;flex-direction:column;align-items:center;gap:12px;max-height:100%}
+.vbox video{max-height:calc(100vh - 150px);max-width:min(92vw,900px);width:auto;background:#000;border:1px solid var(--lined);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vbox .vcap{color:#cbbfae;font-size:14px;display:flex;gap:16px;align-items:baseline}
+.vbox .vcap b{font:italic 400 22px/1.2 var(--serif);color:var(--gold2)}
+.vbox button{position:absolute;border:1px solid rgba(217,189,122,.5);background:rgba(20,17,15,.7);color:#fff;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:26px;line-height:1}
+.vbox button:hover{background:var(--gold);border-color:var(--gold)}
+#vclose{top:16px;right:16px}
+#vprev{left:14px;top:50%;transform:translateY(-50%)}
+#vnext{right:14px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){.vbox{padding:70px 10px 84px}.vbox video{max-width:100%;max-height:calc(100vh - 220px)}#vprev,#vnext{top:auto;bottom:14px;transform:none}#vprev{left:calc(50% - 60px)}#vnext{right:calc(50% - 60px)}}
 .vids .play{position:absolute;inset:0;border:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.6));display:grid;place-items:center;color:#fff}
 .vids .play span{width:62px;height:62px;border-radius:50%;border:1px solid var(--gold2);display:grid;place-items:center;background:rgba(20,17,15,.55);backdrop-filter:blur(4px)}
 .vids figcaption{color:#cbbfae;font-size:14px;margin-top:10px}
@@ -495,6 +508,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
     <button class="btn wa" id="send">Enviar pedido por WhatsApp</button>
   </div>
 </aside>
+<div class="vbox" id="vbox" role="dialog" aria-modal="true" aria-label="Video" aria-hidden="true">
+  <div class="vin"><video id="vplayer" controls playsinline preload="metadata"></video><div class="vcap"><b id="vtitle"></b><span id="vcount"></span></div></div>
+  <button id="vclose" aria-label="Cerrar video">×</button>
+  <button id="vprev" aria-label="Video anterior">‹</button>
+  <button id="vnext" aria-label="Video siguiente">›</button>
+</div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -613,10 +632,18 @@ if(S.galeria&&S.galeria.length){$("#galeria").hidden=false;$("#gal").innerHTML=S
 
 /* ---------- videos ---------- */
 if(S.videos&&S.videos.length){$("#videos").hidden=false;
-  $("#vids").innerHTML=S.videos.map(v=>`<figure><div class="v"><video src="${esc(v.video)}" poster="${esc(v.poster||"")}" preload="none" playsinline loop></video><button class="play" aria-label="Reproducir: ${esc(v.titulo)}"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button></div><figcaption>${esc(v.titulo)}</figcaption></figure>`).join("");
-  $("#vids").addEventListener("click",e=>{const b=e.target.closest(".play");if(!b)return;const vd=b.previousElementSibling;
-    document.querySelectorAll("#vids video").forEach(o=>{if(o!==vd&&!o.paused){o.pause();o.controls=false;o.nextElementSibling.hidden=false}});
-    vd.controls=true;b.hidden=true;vd.play()});
+  const V=S.videos.filter(v=>v.video);
+  $("#vids").innerHTML=V.map((v,i)=>`<figure><div class="v"><img src="${esc(v.poster||"")}" alt="" loading="lazy"><button class="play" data-v="${i}" aria-label="Ver video: ${esc(v.titulo)}"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button></div><figcaption>${esc(v.titulo)}</figcaption></figure>`).join("");
+  const box=$("#vbox"),vp=$("#vplayer");let vi=0,lastFocus=null;
+  function openV(i){vi=(i+V.length)%V.length;const v=V[vi];vp.poster=v.poster||"";vp.src=v.video;$("#vtitle").textContent=v.titulo||"";$("#vcount").textContent=(vi+1)+" / "+V.length;
+    if(!box.classList.contains("on")){lastFocus=document.activeElement;box.classList.add("on");box.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";$("#vclose").focus()}
+    const pr=vp.play();if(pr&&pr.catch)pr.catch(()=>{})}
+  function closeV(){vp.pause();vp.removeAttribute("src");vp.load();box.classList.remove("on");box.setAttribute("aria-hidden","true");document.documentElement.style.overflow="";if(lastFocus)lastFocus.focus()}
+  $("#vids").addEventListener("click",e=>{const b=e.target.closest(".play");if(b)openV(+b.dataset.v)});
+  $("#vclose").onclick=closeV;$("#vprev").onclick=()=>openV(vi-1);$("#vnext").onclick=()=>openV(vi+1);
+  box.addEventListener("click",e=>{if(e.target===box)closeV()});
+  document.addEventListener("keydown",e=>{if(!box.classList.contains("on"))return;if(e.key==="Escape")closeV();if(e.key==="ArrowRight")openV(vi+1);if(e.key==="ArrowLeft")openV(vi-1)});
+  if(V.length<2){$("#vprev").style.display=$("#vnext").style.display="none"}
 }
 
 /* ---------- tienda y horario ---------- */
