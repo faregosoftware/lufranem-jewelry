@@ -254,6 +254,54 @@
       "visible": true
     },
     {
+      "nombre": "Aretes topo con circonia en acero inoxidable",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Aretes de presión con circonia engastada en acero inoxidable dorado, en varios tamaños, del más discreto al más llamativo.",
+      "foto": "fotos/acero-aretes-topo-circonia.jpg",
+      "dibujo": "studs",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Aretes de bolita 2 mm en acero inoxidable",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Aretes de bolita de 2 mm en acero inoxidable dorado. Pequeños y cómodos para el día a día, también para niñas.",
+      "foto": "fotos/acero-aretes-bolita-2mm.jpg",
+      "dibujo": "studs",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Anillos de dama con circonias en acero inoxidable",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillos dorados delicados: lisos, con línea de circonias, trébol y diseños abiertos. Combínalos entre sí.",
+      "foto": "fotos/acero-anillos-dama-circonias.jpg",
+      "dibujo": "solitaire",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Anillos de caballero en acero inoxidable",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillos y argollas para caballero en acero plateado, dorado y combinado: lisos, con franjas negras, labrados y con piedra.",
+      "foto": "fotos/acero-anillos-caballero.jpg",
+      "dibujo": "band",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Relojes de dama clásicos",
       "categoria": "Relojes",
       "precio": 0,
