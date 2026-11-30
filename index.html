@@ -240,7 +240,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .hours div span{white-space:nowrap}
 @media(max-width:520px){.hours div{grid-template-columns:1fr;gap:0}.hours div span:first-child{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a99d8f}}
 @media(max-width:860px){.visit{grid-template-columns:1fr}}
-.map{margin-top:50px;border:1px solid var(--lined);padding:10px;height:clamp(300px,42vw,440px)}
+.map{margin-top:28px;border:1px solid var(--lined);padding:6px;height:clamp(200px,22vw,260px);max-width:520px}
 .map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) contrast(1.05)}
 
 /* ---------- pie ---------- */
@@ -444,6 +444,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
           <a class="btn wa" data-wa="Hola LUFRANEM JEWELRY, quisiera más información.">Escribir por WhatsApp</a>
           <a class="btn line" id="maplink" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
+        <div class="map" id="map"></div>
       </div>
       <div class="store reveal">
         <h3 id="st-n"></h3>
@@ -457,7 +458,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
         </dl>
       </div>
     </div>
-    <div class="wrap map reveal" id="map"></div>
     <p class="wrap note" id="aviso" style="color:#8f8476;text-align:center;margin-top:50px"></p>
   </section>
 </main>
