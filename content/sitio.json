@@ -35,9 +35,9 @@
     },
     {
       "fotos": [
-        "fotos/perfume-jpg-le-beau-le-parfum.jpg",
-        "fotos/perfume-paco-rabanne-1-million.jpg",
-        "fotos/perfume-hugo-boss-hugo.jpg"
+        "fotos/perfume-jpg-le-beau-le-parfum-base.jpg",
+        "fotos/perfume-paco-rabanne-1-million-base.jpg",
+        "fotos/perfume-hugo-boss-hugo-base.jpg"
       ],
       "eyebrow": "Fragancias originales",
       "titulo": "Perfumes que dejan huella",
@@ -52,7 +52,7 @@
       "nombre": "Anillos",
       "texto": "Corazones con halo y piedras de color",
       "dibujo": "ring",
-      "foto": "fotos/anillos-corazon-colores.jpg"
+      "foto": "fotos/anillos-corazon-colores-base.jpg"
     },
     {
       "nombre": "Juegos",
@@ -82,7 +82,7 @@
       "nombre": "Perfumes",
       "texto": "Fragancias originales de las mejores marcas",
       "dibujo": "drops",
-      "foto": "fotos/vitrina-perfumes.jpg"
+      "foto": "fotos/vitrina-perfumes-base.jpg"
     }
   ],
   "nosotros": {
@@ -142,7 +142,7 @@
   ],
   "galeria": [
     {
-      "foto": "fotos/vitrina-perfumes.jpg",
+      "foto": "fotos/vitrina-perfumes-base.jpg",
       "titulo": "Nuestra vitrina de perfumes"
     },
     {
@@ -150,27 +150,27 @@
       "titulo": "Relojes de caballero"
     },
     {
-      "foto": "fotos/cruz-circonias.jpg",
+      "foto": "fotos/cruz-circonias-base.jpg",
       "titulo": "Cruz con circonias"
     },
     {
-      "foto": "fotos/juego-corazones-circonias.jpg",
+      "foto": "fotos/juego-corazones-circonias-base.jpg",
       "titulo": "Collar y pulsera de corazones"
     },
     {
-      "foto": "fotos/medalla-circonias.jpg",
+      "foto": "fotos/medalla-circonias-base.jpg",
       "titulo": "Medalla con circonias"
     },
     {
-      "foto": "fotos/juego-corazon-azul-2.jpg",
+      "foto": "fotos/juego-corazon-azul-2-base.jpg",
       "titulo": "Juego corazón azul"
     },
     {
-      "foto": "fotos/cadenas-plata.jpg",
+      "foto": "fotos/cadenas-plata-base.jpg",
       "titulo": "Cadenas de plata 925"
     },
     {
-      "foto": "fotos/anillos-corazon-colores.jpg",
+      "foto": "fotos/anillos-corazon-colores-base.jpg",
       "titulo": "Anillos corazón"
     }
   ],

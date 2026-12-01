@@ -8,7 +8,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Plata 925 con piedra en forma de corazón y halo de circonias. Colores: azul cielo, blanco, rojo, azul y negro.",
-      "foto": "fotos/anillos-corazon-colores.jpg",
+      "foto": "fotos/anillos-corazon-colores-base.jpg",
       "dibujo": "solitaire",
       "destacado": true,
       "visible": true
@@ -20,7 +20,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Tu nombre o el de quien quieras en plata 925, con cadena incluida. Envíanos el nombre y la letra que prefieras.",
-      "foto": "videos/video-7.jpg",
+      "foto": "fotos/collar-nombre-personalizado-base.jpg",
       "dibujo": "initial",
       "destacado": true,
       "visible": true
@@ -92,7 +92,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Collar y pulsera de corazones totalmente cubiertos de circonias.",
-      "foto": "fotos/juego-corazones-circonias.jpg",
+      "foto": "fotos/juego-corazones-circonias-base.jpg",
       "dibujo": "tennis",
       "destacado": true,
       "visible": false
@@ -116,7 +116,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Cruz cubierta de circonias con cadena de bolitas en plata 925.",
-      "foto": "fotos/cruz-circonias.jpg",
+      "foto": "fotos/cruz-circonias-base.jpg",
       "dibujo": "pendant",
       "destacado": true,
       "visible": false
@@ -140,7 +140,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Medalla con borde de circonias y cadena en plata 925. Se puede grabar.",
-      "foto": "fotos/medalla-circonias.jpg",
+      "foto": "fotos/medalla-circonias-base.jpg",
       "dibujo": "initial",
       "destacado": false,
       "visible": false
@@ -320,7 +320,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Modelos en acero plateado, dorado y combinado, resistentes al agua. Consulta disponibilidad.",
-      "foto": "fotos/relojes-dama.jpg",
+      "foto": "fotos/relojes-dama-base.jpg",
       "dibujo": "watch",
       "destacado": false,
       "visible": true
@@ -368,7 +368,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Caja y pulso cubiertos de circonias para un brillo total.",
-      "foto": "videos/video-4.jpg",
+      "foto": "fotos/reloj-circonias-base.jpg",
       "dibujo": "watch",
       "destacado": false,
       "visible": true
@@ -380,7 +380,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Eau de Parfum Intense para caballero, 125 ml. Fragancia original. Consulta precio y disponibilidad.",
-      "foto": "fotos/perfume-jpg-le-beau-le-parfum.jpg",
+      "foto": "fotos/perfume-jpg-le-beau-le-parfum-base.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true
@@ -392,7 +392,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Eau de Toilette para caballero, 100 ml. Fragancia original. Consulta precio y disponibilidad.",
-      "foto": "fotos/perfume-paco-rabanne-1-million.jpg",
+      "foto": "fotos/perfume-paco-rabanne-1-million-base.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true
@@ -404,7 +404,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Eau de Toilette para caballero. Fragancia original. Consulta precio, tamaños y disponibilidad.",
-      "foto": "fotos/perfume-hugo-boss-hugo.jpg",
+      "foto": "fotos/perfume-hugo-boss-hugo-base.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true
