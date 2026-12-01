@@ -8,7 +8,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Plata 925 con piedra en forma de corazón y halo de circonias. Colores: azul cielo, blanco, rojo, azul y negro.",
-      "foto": "fotos/anillos-corazon-colores-base.jpg",
+      "foto": "fotos/lj-anillos-corazon-colores.jpg",
       "dibujo": "solitaire",
       "destacado": true,
       "visible": true
@@ -20,7 +20,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Tu nombre o el de quien quieras en plata 925, con cadena incluida. Envíanos el nombre y la letra que prefieras.",
-      "foto": "fotos/collar-nombre-personalizado-base.jpg",
+      "foto": "fotos/lj-collar-nombre-personalizado.jpg",
       "dibujo": "initial",
       "destacado": true,
       "visible": true
@@ -32,7 +32,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Collar y pulsera a juego en plata 925, tejido espiga de eslabón grueso.",
-      "foto": "fotos/juego-espiga-plata.jpg",
+      "foto": "fotos/lj-juego-espiga-plata.jpg",
       "dibujo": "chain",
       "destacado": true,
       "visible": true
@@ -44,7 +44,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Collar y pulsera a juego en plata 925, con esferas pulidas y eslabones ovalados calados.",
-      "foto": "fotos/juego-esferas-eslabones-plata.jpg",
+      "foto": "fotos/lj-juego-esferas-eslabones-plata.jpg",
       "dibujo": "pearls",
       "destacado": true,
       "visible": true
@@ -56,7 +56,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Collar con dije de libélula, anillo corazón, anillos solitario y dijes de letra y cruz con circonias. Combínalos a tu gusto.",
-      "foto": "fotos/juego-oro-libelula-anillos-dijes.jpg",
+      "foto": "fotos/lj-juego-oro-libelula-anillos-dijes.jpg",
       "dibujo": "pendant",
       "destacado": true,
       "visible": true
@@ -92,7 +92,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Collar y pulsera de corazones totalmente cubiertos de circonias.",
-      "foto": "fotos/juego-corazones-circonias-base.jpg",
+      "foto": "fotos/lj-juego-corazones-circonias.jpg",
       "dibujo": "tennis",
       "destacado": true,
       "visible": false
@@ -104,7 +104,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Medallas de santos y vírgenes, dijes de ángeles, letras, nombres y números, figuras y más. Pregunta por el modelo que buscas o encarga el tuyo personalizado.",
-      "foto": "fotos/dijes-medallas-plata.jpg",
+      "foto": "fotos/lj-dijes-medallas-plata.jpg",
       "dibujo": "initial",
       "destacado": true,
       "visible": true
@@ -116,7 +116,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Cruz cubierta de circonias con cadena de bolitas en plata 925.",
-      "foto": "fotos/cruz-circonias-base.jpg",
+      "foto": "fotos/lj-cruz-circonias.jpg",
       "dibujo": "pendant",
       "destacado": true,
       "visible": false
@@ -140,7 +140,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Medalla con borde de circonias y cadena en plata 925. Se puede grabar.",
-      "foto": "fotos/medalla-circonias-base.jpg",
+      "foto": "fotos/lj-medalla-circonias.jpg",
       "dibujo": "initial",
       "destacado": false,
       "visible": false
@@ -152,7 +152,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Tejidos cubano, soga, cartier, rolo y esferas, en distintos grosores y largos. Ven a escoger la tuya.",
-      "foto": "fotos/cadenas-variedad-plata.jpg",
+      "foto": "fotos/lj-cadenas-variedad-plata.jpg",
       "dibujo": "chain",
       "destacado": true,
       "visible": true
@@ -164,7 +164,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Gargantilla rígida, espiga, serpiente plana, cubana, soga y bolitas. Consulta materiales, grosores y largos.",
-      "foto": "fotos/cadenas-variedad-doradas.jpg",
+      "foto": "fotos/lj-cadenas-variedad-doradas.jpg",
       "dibujo": "chain",
       "destacado": true,
       "visible": true
@@ -176,7 +176,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Cadena tejido cubano de eslabón grueso, acabado dorado brillante.",
-      "foto": "fotos/cadena-cubana-dorada.jpg",
+      "foto": "fotos/lj-cadena-cubana-dorada.jpg",
       "dibujo": "chain",
       "destacado": true,
       "visible": true
@@ -188,7 +188,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Cadena dorada tejido barbada con dije del Divino Niño.",
-      "foto": "fotos/cadena-dije-divino-nino-dorada.jpg",
+      "foto": "fotos/lj-cadena-dije-divino-nino-dorada.jpg",
       "dibujo": "pendant",
       "destacado": true,
       "visible": true
@@ -200,7 +200,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Cadena dorada tejido barbada con medalla redonda labrada.",
-      "foto": "fotos/cadena-medalla-dorada.jpg",
+      "foto": "fotos/lj-cadena-medalla-dorada.jpg",
       "dibujo": "initial",
       "destacado": true,
       "visible": true
@@ -212,7 +212,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Cadena y pulsera tejido cubano Miami totalmente cubiertas de circonias, con cierre de caja.",
-      "foto": "fotos/cadena-pulsera-cubana-circonias.jpg",
+      "foto": "fotos/lj-cadena-pulsera-cubana-circonias.jpg",
       "dibujo": "tennis",
       "destacado": true,
       "visible": true
@@ -224,7 +224,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Cadenas de plata 925 en tejido barbada, cubano y más, en varios grosores y largos. Pregunta por el modelo que buscas.",
-      "foto": "fotos/cadenas-exhibidor-plata.jpg",
+      "foto": "fotos/lj-cadenas-exhibidor-plata.jpg",
       "dibujo": "chain",
       "destacado": false,
       "visible": true
@@ -236,7 +236,7 @@
       "venta_en_linea": false,
       "metal": "cuero",
       "descripcion": "Esclava de acero con placa para grabar, pulseras de cuero trenzado negro y café, y modelos estampados. Cierre de acero.",
-      "foto": "fotos/pulseras-caballero-cuero-acero.jpg",
+      "foto": "fotos/lj-pulseras-caballero-cuero-acero.jpg",
       "dibujo": "bracelet",
       "destacado": true,
       "visible": true
@@ -248,7 +248,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Pulseras de plata con cierre de dije: corazón, mariposa, lazo y más. Agrégales los dijes que quieras.",
-      "foto": "fotos/pulseras-dijes-plata.jpg",
+      "foto": "fotos/lj-pulseras-dijes-plata.jpg",
       "dibujo": "charms",
       "destacado": true,
       "visible": true
@@ -260,7 +260,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Collar y aretes a juego en acero inoxidable dorado: girasol, mariposa, delfín, flores, tulipán y más. Resistentes, fáciles de cuidar e ideales para regalar.",
-      "foto": "fotos/acero-inoxidable-juegos.jpg",
+      "foto": "fotos/lj-acero-inoxidable-juegos.jpg",
       "dibujo": "pendant",
       "destacado": true,
       "visible": true
@@ -272,7 +272,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Aretes de presión con circonia engastada en acero inoxidable dorado, en varios tamaños, del más discreto al más llamativo.",
-      "foto": "fotos/acero-aretes-topo-circonia.jpg",
+      "foto": "fotos/lj-acero-aretes-topo-circonia.jpg",
       "dibujo": "studs",
       "destacado": true,
       "visible": true
@@ -284,7 +284,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Aretes de bolita de 2 mm en acero inoxidable dorado. Pequeños y cómodos para el día a día, también para niñas.",
-      "foto": "fotos/acero-aretes-bolita-2mm.jpg",
+      "foto": "fotos/lj-acero-aretes-bolita-2mm.jpg",
       "dibujo": "studs",
       "destacado": true,
       "visible": true
@@ -296,7 +296,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Anillos dorados delicados: lisos, con línea de circonias, trébol y diseños abiertos. Combínalos entre sí.",
-      "foto": "fotos/acero-anillos-dama-circonias.jpg",
+      "foto": "fotos/lj-acero-anillos-dama-circonias.jpg",
       "dibujo": "solitaire",
       "destacado": true,
       "visible": true
@@ -308,7 +308,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Anillos y argollas para caballero en acero plateado, dorado y combinado: lisos, con franjas negras, labrados y con piedra.",
-      "foto": "fotos/acero-anillos-caballero.jpg",
+      "foto": "fotos/lj-acero-anillos-caballero.jpg",
       "dibujo": "band",
       "destacado": true,
       "visible": true
@@ -320,7 +320,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Modelos en acero plateado, dorado y combinado, resistentes al agua. Consulta disponibilidad.",
-      "foto": "fotos/relojes-dama-base.jpg",
+      "foto": "fotos/lj-relojes-dama.jpg",
       "dibujo": "watch",
       "destacado": false,
       "visible": true
@@ -332,7 +332,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Deportivos, de vestir y cronógrafos, en acero plateado, dorado y combinado, con correa de silicona, cuero o metal. Consulta modelos disponibles.",
-      "foto": "fotos/relojes-exhibidor.jpg",
+      "foto": "fotos/lj-relojes-exhibidor.jpg",
       "dibujo": "watch",
       "destacado": true,
       "visible": true
@@ -344,7 +344,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Cronógrafo de caballero en acero inoxidable con bisel negro giratorio, esfera esqueleto y fechador.",
-      "foto": "fotos/reloj-cronografo-negro-plateado.jpg",
+      "foto": "fotos/lj-reloj-cronografo-negro-plateado.jpg",
       "dibujo": "watch",
       "destacado": true,
       "visible": true
@@ -356,7 +356,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Cronógrafo con caja dorada, esfera blanca con detalles en oro rosa y pulso combinado plateado y oro rosa.",
-      "foto": "fotos/reloj-cronografo-dorado-oro-rosa.jpg",
+      "foto": "fotos/lj-reloj-cronografo-dorado-oro-rosa.jpg",
       "dibujo": "watch",
       "destacado": true,
       "visible": true
@@ -368,7 +368,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Caja y pulso cubiertos de circonias para un brillo total.",
-      "foto": "fotos/reloj-circonias-base.jpg",
+      "foto": "fotos/lj-reloj-circonias.jpg",
       "dibujo": "watch",
       "destacado": false,
       "visible": true
@@ -380,7 +380,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Eau de Parfum Intense para caballero, 125 ml. Fragancia original. Consulta precio y disponibilidad.",
-      "foto": "fotos/perfume-jpg-le-beau-le-parfum-base.jpg",
+      "foto": "fotos/lj-perfume-jpg-le-beau-le-parfum.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true
@@ -392,7 +392,7 @@
       "venta_en_linea": false,
       "metal": "oro",
       "descripcion": "Eau de Toilette para caballero, 100 ml. Fragancia original. Consulta precio y disponibilidad.",
-      "foto": "fotos/perfume-paco-rabanne-1-million-base.jpg",
+      "foto": "fotos/lj-perfume-paco-rabanne-1-million.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true
@@ -404,7 +404,7 @@
       "venta_en_linea": false,
       "metal": "plata",
       "descripcion": "Eau de Toilette para caballero. Fragancia original. Consulta precio, tamaños y disponibilidad.",
-      "foto": "fotos/perfume-hugo-boss-hugo-base.jpg",
+      "foto": "fotos/lj-perfume-hugo-boss-hugo.jpg",
       "dibujo": "drops",
       "destacado": true,
       "visible": true

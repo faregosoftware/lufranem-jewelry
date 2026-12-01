@@ -9,9 +9,9 @@
   "portada": [
     {
       "fotos": [
-        "fotos/portada-cadena-cubana.jpg",
-        "fotos/juego-esferas-eslabones-plata.jpg",
-        "fotos/juego-espiga-plata.jpg"
+        "fotos/lj-portada-cadena-cubana.jpg",
+        "fotos/lj-juego-esferas-eslabones-plata.jpg",
+        "fotos/lj-juego-espiga-plata.jpg"
       ],
       "eyebrow": "Joyería en plata 925",
       "titulo": "Piezas que cuentan tu historia",
@@ -22,9 +22,9 @@
     },
     {
       "fotos": [
-        "fotos/reloj-cronografo-negro-plateado.jpg",
-        "fotos/reloj-cronografo-dorado-oro-rosa.jpg",
-        "fotos/relojes-exhibidor.jpg"
+        "fotos/lj-reloj-cronografo-negro-plateado.jpg",
+        "fotos/lj-reloj-cronografo-dorado-oro-rosa.jpg",
+        "fotos/lj-relojes-exhibidor.jpg"
       ],
       "eyebrow": "Relojes",
       "titulo": "El tiempo con estilo",
@@ -35,9 +35,9 @@
     },
     {
       "fotos": [
-        "fotos/perfume-jpg-le-beau-le-parfum-base.jpg",
-        "fotos/perfume-paco-rabanne-1-million-base.jpg",
-        "fotos/perfume-hugo-boss-hugo-base.jpg"
+        "fotos/lj-perfume-jpg-le-beau-le-parfum.jpg",
+        "fotos/lj-perfume-paco-rabanne-1-million.jpg",
+        "fotos/lj-perfume-hugo-boss-hugo.jpg"
       ],
       "eyebrow": "Fragancias originales",
       "titulo": "Perfumes que dejan huella",
@@ -52,43 +52,43 @@
       "nombre": "Anillos",
       "texto": "Corazones con halo y piedras de color",
       "dibujo": "ring",
-      "foto": "fotos/anillos-corazon-colores-base.jpg"
+      "foto": "fotos/lj-anillos-corazon-colores.jpg"
     },
     {
       "nombre": "Juegos",
       "texto": "Collar y pulsera a juego",
       "dibujo": "necklace",
-      "foto": "fotos/juego-esferas-eslabones-plata.jpg"
+      "foto": "fotos/lj-juego-esferas-eslabones-plata.jpg"
     },
     {
       "nombre": "Dijes y medallas",
       "texto": "Medallas, dijes, letras y nombres",
       "dibujo": "necklace",
-      "foto": "fotos/dijes-medallas-plata.jpg"
+      "foto": "fotos/lj-dijes-medallas-plata.jpg"
     },
     {
       "nombre": "Cadenas",
       "texto": "Cubana, soga, cartier, espiga y más",
       "dibujo": "chain",
-      "foto": "fotos/cadenas-variedad-plata.jpg"
+      "foto": "fotos/lj-cadenas-variedad-plata.jpg"
     },
     {
       "nombre": "Relojes",
       "texto": "Deportivos, clásicos y de vestir",
       "dibujo": "watch",
-      "foto": "fotos/relojes-exhibidor.jpg"
+      "foto": "fotos/lj-relojes-exhibidor.jpg"
     },
     {
       "nombre": "Perfumes",
       "texto": "Fragancias originales de las mejores marcas",
       "dibujo": "drops",
-      "foto": "fotos/vitrina-perfumes-base.jpg"
+      "foto": "fotos/lj-vitrina-perfumes.jpg"
     }
   ],
   "nosotros": {
     "titulo": "Nuestra historia",
     "subtitulo": "Joyería con alma, hecha para durar",
-    "foto": "fotos/historia-cruz-lj.jpg",
+    "foto": "fotos/lj-historia-cruz-lj.jpg",
     "parrafos": [
       "LUFRANEM JEWELRY nace del gusto por las piezas bien hechas: joyas que se regalan con emoción y se llevan con orgullo durante años.",
       "Trabajamos principalmente plata 925, con cadenas, medallas, dijes, anillos y juegos con circonias, además de relojes. Te acompañamos antes y después de la compra con ajuste de talla, grabado, limpieza y garantía."
@@ -142,35 +142,35 @@
   ],
   "galeria": [
     {
-      "foto": "fotos/vitrina-perfumes-base.jpg",
+      "foto": "fotos/lj-vitrina-perfumes.jpg",
       "titulo": "Nuestra vitrina de perfumes"
     },
     {
-      "foto": "fotos/relojes-exhibidor.jpg",
+      "foto": "fotos/lj-relojes-exhibidor.jpg",
       "titulo": "Relojes de caballero"
     },
     {
-      "foto": "fotos/cruz-circonias-base.jpg",
+      "foto": "fotos/lj-cruz-circonias.jpg",
       "titulo": "Cruz con circonias"
     },
     {
-      "foto": "fotos/juego-corazones-circonias-base.jpg",
+      "foto": "fotos/lj-juego-corazones-circonias.jpg",
       "titulo": "Collar y pulsera de corazones"
     },
     {
-      "foto": "fotos/medalla-circonias-base.jpg",
+      "foto": "fotos/lj-medalla-circonias.jpg",
       "titulo": "Medalla con circonias"
     },
     {
-      "foto": "fotos/juego-corazon-azul-2-base.jpg",
+      "foto": "fotos/lj-juego-corazon-azul-2.jpg",
       "titulo": "Juego corazón azul"
     },
     {
-      "foto": "fotos/cadenas-plata-base.jpg",
+      "foto": "fotos/lj-cadenas-plata.jpg",
       "titulo": "Cadenas de plata 925"
     },
     {
-      "foto": "fotos/anillos-corazon-colores-base.jpg",
+      "foto": "fotos/lj-anillos-corazon-colores.jpg",
       "titulo": "Anillos corazón"
     }
   ],
