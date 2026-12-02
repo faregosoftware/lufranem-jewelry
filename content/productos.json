@@ -230,7 +230,7 @@
       "visible": true
     },
     {
-      "nombre": "Pulseras de caballero en cuero y acero",
+      "nombre": "Pulseras para caballero en cuero y acero",
       "categoria": "Pulseras",
       "precio": 0,
       "venta_en_linea": false,
@@ -290,7 +290,7 @@
       "visible": true
     },
     {
-      "nombre": "Anillos de dama con circonias en acero inoxidable",
+      "nombre": "Anillos para dama con circonias en acero inoxidable",
       "categoria": "Acero inoxidable",
       "precio": 0,
       "venta_en_linea": false,
@@ -302,7 +302,7 @@
       "visible": true
     },
     {
-      "nombre": "Anillos de caballero en acero inoxidable",
+      "nombre": "Anillos para caballero en acero inoxidable",
       "categoria": "Acero inoxidable",
       "precio": 0,
       "venta_en_linea": false,
@@ -314,7 +314,7 @@
       "visible": true
     },
     {
-      "nombre": "Relojes de dama clásicos",
+      "nombre": "Relojes para dama clásicos",
       "categoria": "Relojes",
       "precio": 0,
       "venta_en_linea": false,
@@ -326,7 +326,7 @@
       "visible": true
     },
     {
-      "nombre": "Relojes de caballero",
+      "nombre": "Relojes para caballero",
       "categoria": "Relojes",
       "precio": 0,
       "venta_en_linea": false,
@@ -343,7 +343,7 @@
       "precio": 0,
       "venta_en_linea": false,
       "metal": "plata",
-      "descripcion": "Cronógrafo de caballero en acero inoxidable con bisel negro giratorio, esfera esqueleto y fechador.",
+      "descripcion": "Cronógrafo para caballero en acero inoxidable con bisel negro giratorio, esfera esqueleto y fechador.",
       "foto": "fotos/lj-reloj-cronografo-negro-plateado.jpg",
       "dibujo": "watch",
       "destacado": true,

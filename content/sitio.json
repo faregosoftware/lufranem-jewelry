@@ -28,7 +28,7 @@
       ],
       "eyebrow": "Relojes",
       "titulo": "El tiempo con estilo",
-      "texto": "Cronógrafos, deportivos y clásicos de dama y caballero, en acero plateado, dorado y combinado.",
+      "texto": "Cronógrafos, deportivos y clásicos para dama y caballero, en acero plateado, dorado y combinado.",
       "boton": "Ver relojes",
       "destino": "Productos",
       "categoria": "Relojes"
@@ -147,7 +147,7 @@
     },
     {
       "foto": "fotos/lj-relojes-exhibidor.jpg",
-      "titulo": "Relojes de caballero"
+      "titulo": "Relojes para caballero"
     },
     {
       "foto": "fotos/lj-cruz-circonias.jpg",
@@ -223,7 +223,7 @@
     {
       "video": "videos/video-3.mp4",
       "poster": "videos/video-3.jpg",
-      "titulo": "Relojes de caballero"
+      "titulo": "Relojes para caballero"
     },
     {
       "video": "videos/video-4.mp4",
