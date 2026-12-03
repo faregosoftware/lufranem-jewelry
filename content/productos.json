@@ -446,6 +446,30 @@
       "visible": true
     },
     {
+      "nombre": "Aretes para caballero en acero inoxidable negro y dorado",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "acero",
+      "descripcion": "Argollas, aretes con púa, cruz y topos en acero inoxidable negro y dorado.",
+      "foto": "fotos/lj-acero-aretes-caballero-negro-dorado.jpg",
+      "dibujo": "hoops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Aretes dorados en acero inoxidable: argollas y topos",
+      "categoria": "Acero inoxidable",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "acero",
+      "descripcion": "Argollas lisas y labradas, aretes con cruz, topos de bolita y con circonia en acero inoxidable dorado.",
+      "foto": "fotos/lj-acero-aretes-dorados-argollas-topos.jpg",
+      "dibujo": "hoops",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Reloj cronógrafo negro con correa azul",
       "categoria": "Relojes",
       "precio": 0,
