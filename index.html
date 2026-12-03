@@ -219,6 +219,19 @@ img[src*="/lj-"]{object-position:50% 100%!important;object-fit:cover!important;b
 .vids .v{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;border:1px solid var(--lined)}
 .vids .v img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .vids figure:hover .v img{transform:scale(1.04)}
+.card .pic,.gal figure{cursor:zoom-in}
+.lbox{position:fixed;inset:0;z-index:60;background:rgba(8,6,5,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:56px 76px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lbox.on{opacity:1;visibility:visible}
+.lbox .lin{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%}
+.lbox img{max-height:calc(100vh - 170px);max-width:min(92vw,1000px);width:auto;height:auto;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.96);transition:transform .3s}
+.lbox.on img{transform:none}
+.lbox figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;color:#cbbfae;font-size:14px;text-align:center}
+.lbox figcaption b{font:italic 400 24px/1.2 var(--serif);color:var(--gold2)}
+.lbox figcaption .btn:empty,.lbox figcaption span:empty{display:none}
+.lbox>button{position:absolute;border:1px solid rgba(217,189,122,.5);background:rgba(20,17,15,.7);color:#fff;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:26px;line-height:1}
+.lbox>button:hover{background:var(--gold);border-color:var(--gold)}
+#lclose{top:16px;right:16px}#lprev{left:14px;top:50%;transform:translateY(-50%)}#lnext{right:14px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){.lbox{padding:64px 8px 84px}.lbox img{max-width:100%;max-height:calc(100vh - 230px)}#lprev,#lnext{top:auto;bottom:16px;transform:none}#lprev{left:calc(50% - 60px)}#lnext{right:calc(50% - 60px)}}
 .vbox{position:fixed;inset:0;z-index:60;background:rgba(8,6,5,.92);display:grid;place-items:center;padding:56px 70px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .vbox.on{opacity:1;visibility:visible}
 .vbox .vin{display:flex;flex-direction:column;align-items:center;gap:12px;max-height:100%}
@@ -515,6 +528,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
   <button id="vprev" aria-label="Video anterior">‹</button>
   <button id="vnext" aria-label="Video siguiente">›</button>
 </div>
+<div class="lbox" id="lbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
+  <figure class="lin"><img id="limg" alt=""><figcaption><b id="ltitle"></b><span id="lsub"></span><a class="btn sm" id="lcta" target="_blank" rel="noopener">Consultar</a><span id="lcount"></span></figcaption></figure>
+  <button id="lclose" aria-label="Cerrar foto">×</button>
+  <button id="lprev" aria-label="Foto anterior">‹</button>
+  <button id="lnext" aria-label="Foto siguiente">›</button>
+</div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -645,6 +664,26 @@ if(S.videos&&S.videos.length){$("#videos").hidden=false;
   box.addEventListener("click",e=>{if(e.target===box)closeV()});
   document.addEventListener("keydown",e=>{if(!box.classList.contains("on"))return;if(e.key==="Escape")closeV();if(e.key==="ArrowRight")openV(vi+1);if(e.key==="ArrowLeft")openV(vi-1)});
   if(V.length<2){$("#vprev").style.display=$("#vnext").style.display="none"}
+}
+
+/* ---------- fotos ampliadas ---------- */
+{const lb=$("#lbox"),li=$("#limg");let L=[],k=0,back=null;
+ function showL(i){k=(i+L.length)%L.length;const it=L[k];li.src=it.src;li.alt=it.title||"";$("#ltitle").textContent=it.title||"";$("#lsub").textContent=it.sub||"";
+   const a=$("#lcta");if(it.wa){a.textContent="Consultar";a.href=it.wa;a.style.display=""}else{a.style.display="none"}
+   $("#lcount").textContent=L.length>1?(k+1)+" / "+L.length:"";$("#lprev").style.display=$("#lnext").style.display=L.length>1?"":"none"}
+ function openL(list,i){L=list;if(!L.length)return;back=document.activeElement;showL(i);lb.classList.add("on");lb.setAttribute("aria-hidden","false");document.documentElement.style.overflow="hidden";$("#lclose").focus()}
+ function closeL(){lb.classList.remove("on");lb.setAttribute("aria-hidden","true");document.documentElement.style.overflow="";if(back)back.focus()}
+ document.addEventListener("click",e=>{
+   const pc=e.target.closest(".card .pic");
+   if(pc){const cards=[...document.querySelectorAll("#grid .card")];const list=cards.map(c=>{const im=c.querySelector(".pic img");const t=c.querySelector("h3").textContent;return im?{src:im.currentSrc||im.src,title:t,sub:c.querySelector(".metal").textContent,wa:waLink("Hola, quisiera información sobre: "+t)}:null}).filter(Boolean);
+     const im=pc.querySelector("img");if(!im)return;openL(list,list.findIndex(x=>x.title===pc.closest(".card").querySelector("h3").textContent));return}
+   const gf=e.target.closest(".gal figure");
+   if(gf){const figs=[...document.querySelectorAll(".gal figure")];openL(figs.map(f=>({src:f.querySelector("img").src,title:f.querySelector("figcaption")?.textContent||""})),figs.indexOf(gf))}
+ });
+ $("#lclose").onclick=closeL;$("#lprev").onclick=()=>showL(k-1);$("#lnext").onclick=()=>showL(k+1);
+ lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("lin"))closeL()});
+ document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeL();if(e.key==="ArrowRight")showL(k+1);if(e.key==="ArrowLeft")showL(k-1)});
+ let tx=0;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)showL(k+(d<0?1:-1))});
 }
 
 /* ---------- tienda y horario ---------- */
