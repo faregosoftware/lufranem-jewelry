@@ -26,6 +26,54 @@
       "visible": true
     },
     {
+      "nombre": "Anillo corazón rojo con circonias",
+      "categoria": "Anillos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillo dorado ancho cubierto de circonias, con corazón central bordeado en esmalte rojo.",
+      "foto": "fotos/lj-anillo-corazon-rojo-circonias.jpg",
+      "dibujo": "solitaire",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Anillo solitario labrado dorado",
+      "categoria": "Anillos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillo dorado con banda labrada y piedra central engastada en garras.",
+      "foto": "fotos/lj-anillo-solitario-labrado-dorado.jpg",
+      "dibujo": "solitaire",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Anillo solitario liso dorado",
+      "categoria": "Anillos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillo dorado de banda lisa con piedra central de seis garras. Ideal para compromiso.",
+      "foto": "fotos/lj-anillo-solitario-liso-dorado.jpg",
+      "dibujo": "solitaire",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Anillo solitario doble banda con circonias",
+      "categoria": "Anillos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Anillo dorado de doble banda con circonias y piedra central de cuatro garras.",
+      "foto": "fotos/lj-anillo-solitario-doble-banda-circonias.jpg",
+      "dibujo": "eternity",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Anillo corazón con halo",
       "categoria": "Anillos",
       "precio": 0,
