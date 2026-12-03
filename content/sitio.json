@@ -219,36 +219,6 @@
       "video": "videos/video-2.mp4",
       "poster": "videos/video-2.jpg",
       "titulo": "Juego corazón"
-    },
-    {
-      "video": "videos/video-6.mp4",
-      "poster": "videos/video-6.jpg",
-      "titulo": "Anillos con piedras"
-    },
-    {
-      "video": "videos/video-3.mp4",
-      "poster": "videos/video-3.jpg",
-      "titulo": "Relojes para caballero"
-    },
-    {
-      "video": "videos/video-4.mp4",
-      "poster": "videos/video-4.jpg",
-      "titulo": "Reloj con circonias"
-    },
-    {
-      "video": "videos/video-8.mp4",
-      "poster": "videos/video-8.jpg",
-      "titulo": "Collar con nombre"
-    },
-    {
-      "video": "videos/video-9.mp4",
-      "poster": "videos/video-9.jpg",
-      "titulo": "Collar con nombre"
-    },
-    {
-      "video": "videos/video-5.mp4",
-      "poster": "videos/video-5.jpg",
-      "titulo": "Perfumes"
     }
   ],
   "zona_horaria": "America/Santo_Domingo",
