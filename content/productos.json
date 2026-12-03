@@ -14,6 +14,18 @@
       "visible": true
     },
     {
+      "nombre": "Anillo de iniciales con corazón",
+      "categoria": "Anillos",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Anillo personalizado en plata con dos iniciales unidas por un corazón y banda labrada. Dinos las letras que quieres.",
+      "foto": "fotos/lj-anillo-iniciales-corazon.jpg",
+      "dibujo": "initial",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Anillo corazón con halo",
       "categoria": "Anillos",
       "precio": 0,
