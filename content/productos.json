@@ -218,6 +218,54 @@
       "visible": false
     },
     {
+      "nombre": "Cadena con dije rectangular de circonias",
+      "categoria": "Cadenas",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Cadena fina de plata tejido veneciano con dije rectangular de circonias en diagonal.",
+      "foto": "fotos/lj-cadena-dije-rectangular-circonias.jpg",
+      "dibujo": "pendant",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Cadena soga con dije de circonias",
+      "categoria": "Cadenas",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Cadena de plata tejido soga con dije calado cubierto de circonias.",
+      "foto": "fotos/lj-cadena-soga-dije-circonias.jpg",
+      "dibujo": "chain",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Cadena con medalla de la Virgen y circonias",
+      "categoria": "Cadenas",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Cadena de plata con medalla redonda de la Virgen rodeada de circonias.",
+      "foto": "fotos/lj-cadena-medalla-virgen-circonias.jpg",
+      "dibujo": "initial",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Cadena con Medalla Milagrosa",
+      "categoria": "Cadenas",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Cadena de plata tejido barbada con medalla ovalada de la Virgen Milagrosa.",
+      "foto": "fotos/lj-cadena-medalla-milagrosa.jpg",
+      "dibujo": "initial",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Variedad de cadenas en plata 925",
       "categoria": "Cadenas",
       "precio": 0,
