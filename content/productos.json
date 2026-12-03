@@ -350,6 +350,18 @@
       "visible": true
     },
     {
+      "nombre": "Esclavas de plata labradas",
+      "categoria": "Pulseras",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "plata",
+      "descripcion": "Esclavas rígidas en plata con diseño labrado y cierre de seguridad. Lucen solas o combinadas.",
+      "foto": "fotos/lj-esclavas-plata-labradas.jpg",
+      "dibujo": "bangle",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Pulseras para caballero en cuero y acero",
       "categoria": "Pulseras",
       "precio": 0,
