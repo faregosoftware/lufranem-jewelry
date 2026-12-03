@@ -650,6 +650,54 @@
       "visible": true
     },
     {
+      "nombre": "Lattafa Yara",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Eau de Parfum para dama, de la casa árabe Lattafa. Fragancia original. Consulta precio y disponibilidad.",
+      "foto": "fotos/lj-perfume-lattafa-yara.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Arabian Sky",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Eau de Parfum de estilo árabe en frasco facetado con tapa dorada, presentado en estuche. Consulta precio y disponibilidad.",
+      "foto": "fotos/lj-perfume-arabian-sky.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Original Penguin Iconic Blend",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Fragancia para caballero de Original Penguin, Batch No. 3. Consulta precio y disponibilidad.",
+      "foto": "fotos/lj-perfume-penguin-iconic-blend.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Eternal Garden (aceite de perfume)",
+      "categoria": "Perfumes",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Aceite de perfume Garden de Eternal Perfume Oils, con gotero y estuche. Consulta precio y disponibilidad.",
+      "foto": "fotos/lj-perfume-eternal-garden.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Perfumes y fragancias",
       "categoria": "Perfumes",
       "precio": 0,
