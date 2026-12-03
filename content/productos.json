@@ -720,6 +720,30 @@
       "dibujo": "drops",
       "destacado": false,
       "visible": false
+    },
+    {
+      "nombre": "Brumas, lociones y desinfectantes de manos",
+      "categoria": "Varios",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Brumas corporales y loción con brillo Victoria's Secret, y desinfectantes de manos en spray con aromas frutales. Consulta disponibilidad.",
+      "foto": "fotos/lj-varios-cuidado-personal.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
+    },
+    {
+      "nombre": "Lentes de sol",
+      "categoria": "Varios",
+      "precio": 0,
+      "venta_en_linea": false,
+      "metal": "oro",
+      "descripcion": "Lentes de sol con montura negra y cristales espejados en azul, rojo, naranja, dorado y oscuros. Consulta modelos disponibles.",
+      "foto": "fotos/lj-varios-lentes-de-sol.jpg",
+      "dibujo": "drops",
+      "destacado": true,
+      "visible": true
     }
   ]
 }
