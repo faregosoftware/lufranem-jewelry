@@ -201,6 +201,11 @@
   "aviso": "",
   "videos": [
     {
+      "video": "videos/video-10.mp4",
+      "poster": "videos/video-10.jpg",
+      "titulo": "Cadenas con medalla en plata"
+    },
+    {
       "video": "videos/video-7.mp4",
       "poster": "videos/video-7.jpg",
       "titulo": "Collar con nombre personalizado"
